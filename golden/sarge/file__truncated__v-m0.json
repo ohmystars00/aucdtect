@@ -1,0 +1,12 @@
+{
+ "case": "file__truncated__v-m0",
+ "args": [
+  "-v",
+  "-m0",
+  "corpus/synth/truncated.wav"
+ ],
+ "stdin": null,
+ "rc": 0,
+ "stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[truncated.wav]\nDetected average hi-boundary frequency: 2.074908e+04 Hz\nDetected average lo-boundary frequency: 1.099267e+04 Hz\nDetected average hi-cut frequency: 2.015169e+04 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.195000e+04 Hz\nCoefficient of nonlinearity of a phase: 2.474066e+00\nFirst order smothness: 6.923077e-01\nSecond order smothness: 0.000000e+00\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+ "stderr": "Data analysis:\t\t[3%]\rData analysis:\t\t[6%]\rData analysis:\t\t[9%]\rData analysis:\t\t[12%]\rData analysis:\t\t[15%]\rData analysis:\t\t[18%]\rData analysis:\t\t[21%]\rData analysis:\t\t[24%]\rData analysis:\t\t[27%]\rData analysis:\t\t[30%]\rData analysis:\t\t[34%]\rData analysis:\t\t[37%]\rData analysis:\t\t[37%]\r"
+}

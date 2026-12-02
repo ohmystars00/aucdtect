@@ -1,0 +1,13 @@
+{
+ "case": "file__bits24__v-m0",
+ "args": [
+  "-v",
+  "-m0",
+  "corpus/synth/bits24.wav"
+ ],
+ "stdin": null,
+ "rc": 1,
+ "timeout": false,
+ "stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\nerror: file format is not supported\n",
+ "stderr": ""
+}

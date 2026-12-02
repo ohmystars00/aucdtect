@@ -1,0 +1,12 @@
+{
+ "case": "file__tiny_4000__v-m40",
+ "args": [
+  "-v",
+  "-m40",
+  "corpus/synth/tiny_4000.wav"
+ ],
+ "stdin": null,
+ "rc": 0,
+ "stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[tiny_4000.wav]\nDetected average hi-boundary frequency: 2.118300e+04 Hz\nDetected average lo-boundary frequency: 9.733000e+03 Hz\nDetected average hi-cut frequency: 2.137700e+04 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.128300e+04 Hz\nCoefficient of nonlinearity of a phase: 2.963465e+00\nFirst order smothness: 1.000000e+00\nSecond order smothness: 0.000000e+00\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+ "stderr": "Data analysis:\t\t[100%]\r"
+}

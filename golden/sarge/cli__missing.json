@@ -1,0 +1,11 @@
+{
+ "case": "cli__missing",
+ "args": [
+  "-v",
+  "corpus/does_not_exist.wav"
+ ],
+ "stdin": null,
+ "rc": 1,
+ "stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\nerror: can't open file 'does_not_exist.wav'\n",
+ "stderr": ""
+}

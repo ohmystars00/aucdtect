@@ -1,0 +1,13 @@
+{
+ "case": "file__sine_sweep__v-m8",
+ "args": [
+  "-v",
+  "-m8",
+  "corpus/synth/sine_sweep.wav"
+ ],
+ "stdin": null,
+ "rc": -6,
+ "timeout": false,
+ "stdout": "",
+ "stderr": "Data analysis:\t\t[8%]\rData analysis:\t\t[16%]\rData analysis:\t\t[25%]\rData analysis:\t\t[33%]\rData analysis:\t\t[41%]\rData analysis:\t\t[50%]\rData analysis:\t\t[58%]\rData analysis:\t\t[66%]\rData analysis:\t\t[75%]\rData analysis:\t\t[83%]\rData analysis:\t\t[91%]\rData analysis:\t\t[100%]\rdouble free or corruption (!prev)\n"
+}

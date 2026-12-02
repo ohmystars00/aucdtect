@@ -1,0 +1,10 @@
+{
+ "case": "file__rate48k__plain",
+ "args": [
+  "corpus/synth/rate48k.wav"
+ ],
+ "stdin": null,
+ "rc": 0,
+ "stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[rate48k.wav]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+ "stderr": "Data analysis:\t\t[15%]\rData analysis:\t\t[30%]\rData analysis:\t\t[46%]\rData analysis:\t\t[61%]\rData analysis:\t\t[76%]\rData analysis:\t\t[92%]\rData analysis:\t\t[100%]\r"
+}

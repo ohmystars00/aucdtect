@@ -1,0 +1,11 @@
+{
+ "case": "file__tiny_4000__plain",
+ "args": [
+  "corpus/synth/tiny_4000.wav"
+ ],
+ "stdin": null,
+ "rc": -6,
+ "timeout": false,
+ "stdout": "",
+ "stderr": "Data analysis:\t\t[100%]\rdouble free or corruption (!prev)\n"
+}

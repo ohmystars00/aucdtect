@@ -1,0 +1,12 @@
+{
+ "case": "file__sine_sweep__v-m40",
+ "args": [
+  "-v",
+  "-m40",
+  "corpus/synth/sine_sweep.wav"
+ ],
+ "stdin": null,
+ "rc": 0,
+ "stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[sine_sweep.wav]\nDetected average hi-boundary frequency: 1.625533e+04 Hz\nDetected average lo-boundary frequency: 1.607900e+04 Hz\nDetected average hi-cut frequency: 1.874600e+04 Hz\nDetected average lo-cut frequency: 1.233500e+04 Hz\nMaximum probablis boundary frequency: 1.848300e+04 Hz\nCoefficient of nonlinearity of a phase: 2.227921e-01\nFirst order smothness: 3.333333e-01\nSecond order smothness: 6.666667e-01\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+ "stderr": "Data analysis:\t\t[38%]\rData analysis:\t\t[76%]\rData analysis:\t\t[100%]\r"
+}

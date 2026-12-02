@@ -1,0 +1,12 @@
+{
+ "case": "file__exact_8192x2__v-m8",
+ "args": [
+  "-v",
+  "-m8",
+  "corpus/synth/exact_8192x2.wav"
+ ],
+ "stdin": null,
+ "rc": 0,
+ "stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[exact_8192x2.wav]\nDetected average hi-boundary frequency: 1.979900e+04 Hz\nDetected average lo-boundary frequency: 8.349000e+03 Hz\nDetected average hi-cut frequency: 1.954600e+04 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 1.989900e+04 Hz\nCoefficient of nonlinearity of a phase: 2.613089e+00\nFirst order smothness: 1.000000e+00\nSecond order smothness: 0.000000e+00\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+ "stderr": "Data analysis:\t\t[100%]\r"
+}

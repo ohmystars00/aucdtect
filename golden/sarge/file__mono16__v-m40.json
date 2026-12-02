@@ -1,0 +1,12 @@
+{
+ "case": "file__mono16__v-m40",
+ "args": [
+  "-v",
+  "-m40",
+  "corpus/synth/mono16.wav"
+ ],
+ "stdin": null,
+ "rc": 0,
+ "stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[mono16.wav]\nDetected average hi-boundary frequency: 2.059967e+04 Hz\nDetected average lo-boundary frequency: 1.198633e+04 Hz\nDetected average hi-cut frequency: 2.134267e+04 Hz\nDetected average lo-cut frequency: 1.184000e+03 Hz\nMaximum probablis boundary frequency: 2.128300e+04 Hz\nCoefficient of nonlinearity of a phase: 3.095874e+00\nFirst order smothness: 1.000000e+00\nSecond order smothness: 3.333333e-01\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+ "stderr": "Data analysis:\t\t[39%]\rData analysis:\t\t[78%]\rData analysis:\t\t[100%]\r"
+}

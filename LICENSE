@@ -1,0 +1,20 @@
+auCDtect 0.8.2
+Copyright (c) 2004 Oleg Berngardt. All rights reserved.
+Copyright (c) 2004 Alexander Djourik. All rights reserved.
+
+The original program was released with these terms (from its Readme, included in original/):
+
+    This program is free software; you may redistribute it freely as
+    long as you do not charge for it.
+
+    This program is distributed "AS IS" in the hope that it will be
+    useful, but WITHOUT ANY WARRANTY; without even the implied
+    warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+This repository contains the original binary, a reconstruction of its algorithm, and a rewrite
+derived from that reconstruction (including the original's neural-network weights). All of it is
+distributed on the original's terms above: you may use and redistribute it freely, but you may not
+charge for it, and it comes with no warranty of any kind.
+
+This rewrite is an independent project. It is not affiliated with or endorsed by the original
+authors.

@@ -1,0 +1,107 @@
+addr	name	bytes	thunk	callees
+080487d4	_init	24	false	FUN_08048a50,FUN_080489b4,FUN_0805e0b0,
+080487ec	FUN_080487ec	12	false	
+080487fc	ferror	6	true	ferror,
+0804880c	feof	6	true	feof,
+0804881c	log10	6	true	log10,
+0804882c	fprintf	6	true	fprintf,
+0804883c	pow	6	true	pow,
+0804884c	__rethrow	6	true	__rethrow,
+0804885c	fread	6	true	fread,
+0804886c	__deregister_frame_info	6	true	__deregister_frame_info,
+0804887c	fseek	6	true	fseek,
+0804888c	atan2	6	true	atan2,
+0804889c	__libc_start_main	6	true	__libc_start_main,
+080488ac	sqrt	6	true	sqrt,
+080488bc	strrchr	6	true	strrchr,
+080488cc	exit	6	true	exit,
+080488dc	atoi	6	true	atoi,
+080488ec	calloc	6	true	calloc,
+080488fc	free	6	true	free,
+0804890c	memset	6	true	memset,
+0804891c	strncpy	6	true	strncpy,
+0804892c	fopen	6	true	fopen,
+0804893c	__builtin_delete	6	true	__builtin_delete,
+0804894c	__builtin_new	6	true	__builtin_new,
+0804895c	log	6	true	log,
+0804896c	__register_frame_info	6	true	__register_frame_info,
+0804897c	strcpy	6	true	strcpy,
+08048990	entry	34	false	__libc_start_main,
+080489b4	FUN_080489b4	34	false	__gmon_start__,
+080489e0	FUN_080489e0	93	false	__deregister_frame_info,
+08048a40	FUN_08048a40	10	false	
+08048a50	FUN_08048a50	40	false	__register_frame_info,
+08048a80	FUN_08048a80	10	false	
+08048a90	FUN_08048a90	150	false	fseek,fread,ferror,
+08048b2c	FUN_08048b2c	119	false	strrchr,strcpy,strncpy,
+08048ba8	FUN_08048ba8	719	false	FUN_0804a044,feof,exit,FUN_08048a90,fprintf,fread,fopen,FUN_08048b2c,ferror,
+08048e8c	FUN_08048e8c	141	false	exit,fprintf,strcpy,calloc,
+08048f20	FUN_08048f20	61	false	free,
+08048f60	FUN_08048f60	258	false	exit,fprintf,
+08049064	FUN_08049064	573	false	fprintf,
+080492a4	FUN_080492a4	1175	false	FUN_08049064,FUN_08049778,atoi,free,fprintf,FUN_0804c3c0,FUN_08048ba8,FUN_080497c4,__builtin_new,FUN_08048e8c,FUN_0804aac0,__builtin_delete,FUN_08048f60,
+08049778	FUN_08049778	42	false	
+080497a4	FUN_080497a4	32	false	__builtin_delete,
+080497c4	FUN_080497c4	551	false	memset,
+080499f0	FUN_080499f0	604	false	sqrt,memset,
+08049c60	FUN_08049c60	880	false	FUN_0805d3e4,FUN_0804c5d8,
+08049fe4	FUN_08049fe4	93	false	
+0804a044	FUN_0804a044	2621	false	atan2,FUN_080499f0,FUN_08049c60,sqrt,log10,log,FUN_0804c668,
+0804aac0	FUN_0804aac0	6297	false	sqrt,FUN_0804cb18,FUN_0805cb14,log,pow,FUN_0805d324,memset,FUN_0805ce20,
+0804c3c0	FUN_0804c3c0	288	false	
+0804c4ec	FUN_0804c4ec	51	false	
+0804c520	FUN_0804c520	51	false	
+0804c554	FUN_0804c554	67	false	
+0804c598	FUN_0804c598	64	false	
+0804c5d8	FUN_0804c5d8	40	false	sqrt,
+0804c600	FUN_0804c600	19	false	
+0804c614	FUN_0804c614	82	false	
+0804c668	FUN_0804c668	98	false	
+0804c6d0	FUN_0804c6d0	123	false	
+0804c74c	FUN_0804c74c	52	false	
+0804c780	FUN_0804c780	101	false	
+0804c7e8	FUN_0804c7e8	272	false	FUN_0804c6d0,
+0804c900	FUN_0804c900	272	false	FUN_0804c74c,
+0804ca18	FUN_0804ca18	249	false	FUN_0804c780,
+0804cb18	FUN_0804cb18	33557	false	FUN_0804c7e8,free,FUN_0804c900,calloc,FUN_0804ca18,
+08054e44	FUN_08054e44	15966	false	
+08058cac	FUN_08058cac	15966	false	
+0805cb14	FUN_0805cb14	332	false	FUN_08054e44,FUN_08058cac,
+0805cc70	FUN_0805cc70	152	false	
+0805cd10	FUN_0805cd10	135	false	sqrt,
+0805cd9c	FUN_0805cd9c	129	false	
+0805ce20	FUN_0805ce20	847	false	FUN_0805cd10,FUN_0805cd9c,FUN_0805cc70,
+0805d180	FUN_0805d180	123	false	
+0805d200	FUN_0805d200	163	false	FUN_0805d180,
+0805d2a4	FUN_0805d2a4	123	false	
+0805d324	FUN_0805d324	187	false	FUN_0805d2a4,FUN_0805d200,
+0805d3e4	FUN_0805d3e4	3225	false	
+0805e0b0	FUN_0805e0b0	48	false	
+0805e0e0	FUN_0805e0e0	10	false	
+0805e0f0	_fini	30	false	FUN_080489e0,
+080a4000	ferror	1	true	
+080a4004	feof	1	true	
+080a4008	log10	1	true	
+080a400c	fprintf	1	true	
+080a4010	pow	1	true	
+080a4014	__rethrow	1	true	
+080a4018	fread	1	true	
+080a401c	__deregister_frame_info	1	true	
+080a4020	fseek	1	true	
+080a4024	atan2	1	true	
+080a4028	__libc_start_main	1	true	
+080a402c	sqrt	1	true	
+080a4030	strrchr	1	true	
+080a4034	exit	1	true	
+080a4038	atoi	1	true	
+080a403c	calloc	1	true	
+080a4040	free	1	true	
+080a4044	memset	1	true	
+080a4048	strncpy	1	true	
+080a404c	fopen	1	true	
+080a4050	__builtin_delete	1	true	
+080a4054	__builtin_new	1	true	
+080a4058	log	1	true	
+080a405c	__register_frame_info	1	true	
+080a4060	__gmon_start__	1	true	
+080a4064	strcpy	1	true	

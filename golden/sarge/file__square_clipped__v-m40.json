@@ -1,0 +1,12 @@
+{
+ "case": "file__square_clipped__v-m40",
+ "args": [
+  "-v",
+  "-m40",
+  "corpus/synth/square_clipped.wav"
+ ],
+ "stdin": null,
+ "rc": 0,
+ "stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[square_clipped.wav]\nDetected average hi-boundary frequency: 0.000000e+00 Hz\nDetected average lo-boundary frequency: 0.000000e+00 Hz\nDetected average hi-cut frequency: 0.000000e+00 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.989900e+04 Hz\nCoefficient of nonlinearity of a phase: 1.000000e+01\nFirst order smothness: nan\nSecond order smothness: nan\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+ "stderr": "Data analysis:\t\t[38%]\rData analysis:\t\t[76%]\rData analysis:\t\t[100%]\r"
+}

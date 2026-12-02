@@ -1,0 +1,12 @@
+{
+ "case": "file__lowpassed_noise_16k__v-m40",
+ "args": [
+  "-v",
+  "-m40",
+  "corpus/synth/lowpassed_noise_16k.wav"
+ ],
+ "stdin": null,
+ "rc": 0,
+ "stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[lowpassed_noise_16k.wav]\nDetected average hi-boundary frequency: 2.155767e+04 Hz\nDetected average lo-boundary frequency: 2.124200e+04 Hz\nDetected average hi-cut frequency: 2.173733e+04 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.152500e+04 Hz\nCoefficient of nonlinearity of a phase: 1.166713e+00\nFirst order smothness: 3.333333e-01\nSecond order smothness: 0.000000e+00\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+ "stderr": "Data analysis:\t\t[38%]\rData analysis:\t\t[76%]\rData analysis:\t\t[100%]\r"
+}

@@ -1,0 +1,13 @@
+{
+ "case": "stdin__truncated__v-m8",
+ "args": [
+  "-v",
+  "-m8",
+  "--"
+ ],
+ "stdin": "corpus/synth/truncated.wav",
+ "rc": null,
+ "timeout": true,
+ "stdout": "",
+ "stderr": "Data analysis:\t\t[27%]\r"
+}

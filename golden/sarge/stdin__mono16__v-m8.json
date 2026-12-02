@@ -1,0 +1,13 @@
+{
+ "case": "stdin__mono16__v-m8",
+ "args": [
+  "-v",
+  "-m8",
+  "--"
+ ],
+ "stdin": "corpus/synth/mono16.wav",
+ "rc": null,
+ "timeout": true,
+ "stdout": "",
+ "stderr": "Data analysis:\t\t[9%]\rData analysis:\t\t[18%]\rData analysis:\t\t[27%]\rData analysis:\t\t[37%]\rData analysis:\t\t[46%]\rData analysis:\t\t[55%]\rData analysis:\t\t[65%]\rData analysis:\t\t[74%]\rData analysis:\t\t[83%]\rData analysis:\t\t[92%]\r"
+}

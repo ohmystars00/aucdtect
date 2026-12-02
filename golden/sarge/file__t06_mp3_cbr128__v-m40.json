@@ -1,0 +1,12 @@
+{
+ "case": "file__t06_mp3_cbr128__v-m40",
+ "args": [
+  "-v",
+  "-m40",
+  "corpus/lossy/t06_mp3_cbr128.wav"
+ ],
+ "stdin": null,
+ "rc": 0,
+ "stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[t06_mp3_cbr128.wav]\nDetected average hi-boundary frequency: 2.017021e+04 Hz\nDetected average lo-boundary frequency: 1.531076e+04 Hz\nDetected average hi-cut frequency: 1.897321e+04 Hz\nDetected average lo-cut frequency: 1.254955e+04 Hz\nMaximum probablis boundary frequency: 2.135800e+04 Hz\nCoefficient of nonlinearity of a phase: 1.464460e-01\nFirst order smothness: 7.083333e-01\nSecond order smothness: 4.583333e-01\n\n------------------------------------------------------------\nThis track looks like MPEG with probability 100%\n\n",
+ "stderr": "Data analysis:\t\t[4%]\rData analysis:\t\t[8%]\rData analysis:\t\t[12%]\rData analysis:\t\t[16%]\rData analysis:\t\t[21%]\rData analysis:\t\t[25%]\rData analysis:\t\t[29%]\rData analysis:\t\t[33%]\rData analysis:\t\t[38%]\rData analysis:\t\t[42%]\rData analysis:\t\t[46%]\rData analysis:\t\t[50%]\rData analysis:\t\t[55%]\rData analysis:\t\t[59%]\rData analysis:\t\t[63%]\rData analysis:\t\t[67%]\rData analysis:\t\t[71%]\rData analysis:\t\t[76%]\rData analysis:\t\t[80%]\rData analysis:\t\t[84%]\rData analysis:\t\t[88%]\rData analysis:\t\t[93%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\r"
+}

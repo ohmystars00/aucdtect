@@ -1,0 +1,60 @@
+#!/bin/sh
+# Heavily based on the Slackware 13.0 SlackBuild
+# http://tta.sourceforge.net
+# Packagers Gohanz ( gohanz@infinito.it)
+# http://www.slacky.eu
+
+CWD=`pwd`
+if ["$TMP" = ""]; then
+ TMP=/tmp
+fi
+
+PKG=$TMP/package-aucdtect
+NAME=aucdtect
+VERSION=0.8.2
+ARCH=${ARCH:-i686}
+BUILD=4as
+
+if [ ! -d $TMP ]; then
+ mkdir -p $TMP
+fi
+if [ ! -d $PKG ]; then
+ mkdir -p $PKG
+fi
+
+cd $TMP
+tar xvzf  $CWD/$NAME-$VERSION.tgz
+
+echo "+-------------------------------------+"
+echo "| Starting SlackBuild  $NAME-$VERSION |"
+echo "+-------------------------------------+"
+
+cd $NAME-$VERSION
+
+chown -R root:root .
+
+mkdir -p $PKG/usr/bin
+mkdir -p $PKG/usr/doc/$NAME-$VERSION
+
+cp -a auCDtect  $PKG/usr/bin
+
+cp -a Readme $PKG/usr/doc/$NAME-$VERSION
+
+( cd $CWD
+cp -a *.SlackBuild slack-desc $PKG/usr/doc/$NAME-$VERSION
+chown -R root:root $PKG/usr/doc/$NAME-$VERSION
+)
+
+mkdir -p $PKG/install
+cat $CWD/slack-desc > $PKG/install/slack-desc
+
+cd $PKG
+requiredbuilder -v -y -s $CWD $PKG
+makepkg -l y -c n $CWD/$NAME-$VERSION-$ARCH-$BUILD.txz
+
+if [ "$1" = "--cleanup" ]; then
+ rm -rf $TMP/$NAME-$VERSION
+ rm -rf $PKG
+fi
+
+

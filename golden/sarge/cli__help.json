@@ -1,0 +1,10 @@
+{
+ "case": "cli__help",
+ "args": [
+  "-h"
+ ],
+ "stdin": null,
+ "rc": 0,
+ "stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nUsage:\tauCDtect [commands/options] (track.wav|*.wav)\n------------------------------------------------------------\ncommands:\n------------------------------------------------------------\n\t--\tread data from stdin\n\t-d\tsummary conclusion for set of tracks\n\t-v\tverbose mode\n\t-h\tthis help\n------------------------------------------------------------\noptions:\n------------------------------------------------------------\n\t-mS\tdetect mode S=[0..40], default 8\n\t\t0 - slow and most accurate\n\t\t40 - fast, but less accurate\n------------------------------------------------------------\nFor more information please visit: http://www.true-audio.com\n\n",
+ "stderr": ""
+}

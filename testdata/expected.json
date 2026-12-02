@@ -1,0 +1,925 @@
+[
+{
+"args": [
+"-v",
+"-m8",
+"testdata/bright.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[bright.flac]\nDetected average hi-boundary frequency: 2.066188e+04 Hz\nDetected average lo-boundary frequency: 1.085986e+04 Hz\nDetected average hi-cut frequency: 2.034762e+04 Hz\nDetected average lo-cut frequency: 2.417000e+03 Hz\nMaximum probablis boundary frequency: 2.193400e+04 Hz\nCoefficient of nonlinearity of a phase: 1.514799e+00\nFirst order smothness: 8.750000e-01\nSecond order smothness: 1.250000e-01\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\r",
+"case": "bright__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/bright.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[bright.flac]\nDetected average hi-boundary frequency: 2.041491e+04 Hz\nDetected average lo-boundary frequency: 1.225869e+04 Hz\nDetected average hi-cut frequency: 2.057088e+04 Hz\nDetected average lo-cut frequency: 2.417000e+03 Hz\nMaximum probablis boundary frequency: 2.190700e+04 Hz\nCoefficient of nonlinearity of a phase: 1.480140e+00\nFirst order smothness: 4.461538e-01\nSecond order smothness: 1.538462e-02\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[1%]\rData analysis:\t\t[3%]\rData analysis:\t\t[4%]\rData analysis:\t\t[6%]\rData analysis:\t\t[7%]\rData analysis:\t\t[9%]\rData analysis:\t\t[10%]\rData analysis:\t\t[12%]\rData analysis:\t\t[13%]\rData analysis:\t\t[15%]\rData analysis:\t\t[17%]\rData analysis:\t\t[18%]\rData analysis:\t\t[20%]\rData analysis:\t\t[21%]\rData analysis:\t\t[23%]\rData analysis:\t\t[24%]\rData analysis:\t\t[26%]\rData analysis:\t\t[27%]\rData analysis:\t\t[29%]\rData analysis:\t\t[30%]\rData analysis:\t\t[32%]\rData analysis:\t\t[34%]\rData analysis:\t\t[35%]\rData analysis:\t\t[37%]\rData analysis:\t\t[38%]\rData analysis:\t\t[40%]\rData analysis:\t\t[41%]\rData analysis:\t\t[43%]\rData analysis:\t\t[44%]\rData analysis:\t\t[46%]\rData analysis:\t\t[47%]\rData analysis:\t\t[49%]\rData analysis:\t\t[51%]\rData analysis:\t\t[52%]\rData analysis:\t\t[54%]\rData analysis:\t\t[55%]\rData analysis:\t\t[57%]\rData analysis:\t\t[58%]\rData analysis:\t\t[60%]\rData analysis:\t\t[61%]\rData analysis:\t\t[63%]\rData analysis:\t\t[65%]\rData analysis:\t\t[66%]\rData analysis:\t\t[68%]\rData analysis:\t\t[69%]\rData analysis:\t\t[71%]\rData analysis:\t\t[72%]\rData analysis:\t\t[74%]\rData analysis:\t\t[75%]\rData analysis:\t\t[77%]\rData analysis:\t\t[78%]\rData analysis:\t\t[80%]\rData analysis:\t\t[82%]\rData analysis:\t\t[83%]\rData analysis:\t\t[85%]\rData analysis:\t\t[86%]\rData analysis:\t\t[88%]\rData analysis:\t\t[89%]\rData analysis:\t\t[91%]\rData analysis:\t\t[92%]\rData analysis:\t\t[94%]\rData analysis:\t\t[95%]\rData analysis:\t\t[97%]\rData analysis:\t\t[99%]\rData analysis:\t\t[100%]\r",
+"case": "bright__-v-m0"
+},
+{
+"args": [
+"-m40",
+"testdata/bright.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[bright.flac]\n\n------------------------------------------------------------\nCould not qualify the source of this track.\n\n",
+"stderr": "Data analysis:\t\t[63%]\rData analysis:\t\t[100%]\r",
+"case": "bright__-m40"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/bright_aac_96.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[bright_aac_96.flac]\nDetected average hi-boundary frequency: 1.800438e+04 Hz\nDetected average lo-boundary frequency: 1.588871e+04 Hz\nDetected average hi-cut frequency: 1.708250e+04 Hz\nDetected average lo-cut frequency: 1.592786e+04 Hz\nMaximum probablis boundary frequency: 1.717000e+04 Hz\nCoefficient of nonlinearity of a phase: 1.464120e-01\nFirst order smothness: 8.750000e-01\nSecond order smothness: 8.750000e-01\n\n------------------------------------------------------------\nCould not qualify the source of this track.\n\n",
+"stderr": "Data analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\r",
+"case": "bright_aac_96__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/bright_aac_96.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[bright_aac_96.flac]\nDetected average hi-boundary frequency: 1.752263e+04 Hz\nDetected average lo-boundary frequency: 1.578046e+04 Hz\nDetected average hi-cut frequency: 1.744934e+04 Hz\nDetected average lo-cut frequency: 1.587347e+04 Hz\nMaximum probablis boundary frequency: 1.587800e+04 Hz\nCoefficient of nonlinearity of a phase: 8.542078e-02\nFirst order smothness: 9.076923e-01\nSecond order smothness: 9.076923e-01\n\n------------------------------------------------------------\nCould not qualify the source of this track.\n\n",
+"stderr": "Data analysis:\t\t[1%]\rData analysis:\t\t[3%]\rData analysis:\t\t[4%]\rData analysis:\t\t[6%]\rData analysis:\t\t[7%]\rData analysis:\t\t[9%]\rData analysis:\t\t[10%]\rData analysis:\t\t[12%]\rData analysis:\t\t[13%]\rData analysis:\t\t[15%]\rData analysis:\t\t[17%]\rData analysis:\t\t[18%]\rData analysis:\t\t[20%]\rData analysis:\t\t[21%]\rData analysis:\t\t[23%]\rData analysis:\t\t[24%]\rData analysis:\t\t[26%]\rData analysis:\t\t[27%]\rData analysis:\t\t[29%]\rData analysis:\t\t[30%]\rData analysis:\t\t[32%]\rData analysis:\t\t[34%]\rData analysis:\t\t[35%]\rData analysis:\t\t[37%]\rData analysis:\t\t[38%]\rData analysis:\t\t[40%]\rData analysis:\t\t[41%]\rData analysis:\t\t[43%]\rData analysis:\t\t[44%]\rData analysis:\t\t[46%]\rData analysis:\t\t[47%]\rData analysis:\t\t[49%]\rData analysis:\t\t[51%]\rData analysis:\t\t[52%]\rData analysis:\t\t[54%]\rData analysis:\t\t[55%]\rData analysis:\t\t[57%]\rData analysis:\t\t[58%]\rData analysis:\t\t[60%]\rData analysis:\t\t[61%]\rData analysis:\t\t[63%]\rData analysis:\t\t[65%]\rData analysis:\t\t[66%]\rData analysis:\t\t[68%]\rData analysis:\t\t[69%]\rData analysis:\t\t[71%]\rData analysis:\t\t[72%]\rData analysis:\t\t[74%]\rData analysis:\t\t[75%]\rData analysis:\t\t[77%]\rData analysis:\t\t[78%]\rData analysis:\t\t[80%]\rData analysis:\t\t[82%]\rData analysis:\t\t[83%]\rData analysis:\t\t[85%]\rData analysis:\t\t[86%]\rData analysis:\t\t[88%]\rData analysis:\t\t[89%]\rData analysis:\t\t[91%]\rData analysis:\t\t[92%]\rData analysis:\t\t[94%]\rData analysis:\t\t[95%]\rData analysis:\t\t[97%]\rData analysis:\t\t[99%]\rData analysis:\t\t[100%]\r",
+"case": "bright_aac_96__-v-m0"
+},
+{
+"args": [
+"-m40",
+"testdata/bright_aac_96.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[bright_aac_96.flac]\n\n------------------------------------------------------------\nCould not qualify the source of this track.\n\n",
+"stderr": "Data analysis:\t\t[63%]\rData analysis:\t\t[100%]\r",
+"case": "bright_aac_96__-m40"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/bright_mp3_128.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[bright_mp3_128.flac]\nDetected average hi-boundary frequency: 1.820775e+04 Hz\nDetected average lo-boundary frequency: 1.724012e+04 Hz\nDetected average hi-cut frequency: 1.899312e+04 Hz\nDetected average lo-cut frequency: 1.719817e+04 Hz\nMaximum probablis boundary frequency: 1.745500e+04 Hz\nCoefficient of nonlinearity of a phase: 9.646153e-02\nFirst order smothness: 1.000000e+00\nSecond order smothness: 7.500000e-01\n\n------------------------------------------------------------\nCould not qualify the source of this track.\n\n",
+"stderr": "Data analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\r",
+"case": "bright_mp3_128__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/bright_mp3_128.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[bright_mp3_128.flac]\nDetected average hi-boundary frequency: 1.842045e+04 Hz\nDetected average lo-boundary frequency: 1.712411e+04 Hz\nDetected average hi-cut frequency: 1.879911e+04 Hz\nDetected average lo-cut frequency: 1.720618e+04 Hz\nMaximum probablis boundary frequency: 1.739100e+04 Hz\nCoefficient of nonlinearity of a phase: 9.646153e-02\nFirst order smothness: 8.615385e-01\nSecond order smothness: 7.538462e-01\n\n------------------------------------------------------------\nCould not qualify the source of this track.\n\n",
+"stderr": "Data analysis:\t\t[1%]\rData analysis:\t\t[3%]\rData analysis:\t\t[4%]\rData analysis:\t\t[6%]\rData analysis:\t\t[7%]\rData analysis:\t\t[9%]\rData analysis:\t\t[10%]\rData analysis:\t\t[12%]\rData analysis:\t\t[13%]\rData analysis:\t\t[15%]\rData analysis:\t\t[17%]\rData analysis:\t\t[18%]\rData analysis:\t\t[20%]\rData analysis:\t\t[21%]\rData analysis:\t\t[23%]\rData analysis:\t\t[24%]\rData analysis:\t\t[26%]\rData analysis:\t\t[27%]\rData analysis:\t\t[29%]\rData analysis:\t\t[30%]\rData analysis:\t\t[32%]\rData analysis:\t\t[34%]\rData analysis:\t\t[35%]\rData analysis:\t\t[37%]\rData analysis:\t\t[38%]\rData analysis:\t\t[40%]\rData analysis:\t\t[41%]\rData analysis:\t\t[43%]\rData analysis:\t\t[44%]\rData analysis:\t\t[46%]\rData analysis:\t\t[47%]\rData analysis:\t\t[49%]\rData analysis:\t\t[51%]\rData analysis:\t\t[52%]\rData analysis:\t\t[54%]\rData analysis:\t\t[55%]\rData analysis:\t\t[57%]\rData analysis:\t\t[58%]\rData analysis:\t\t[60%]\rData analysis:\t\t[61%]\rData analysis:\t\t[63%]\rData analysis:\t\t[65%]\rData analysis:\t\t[66%]\rData analysis:\t\t[68%]\rData analysis:\t\t[69%]\rData analysis:\t\t[71%]\rData analysis:\t\t[72%]\rData analysis:\t\t[74%]\rData analysis:\t\t[75%]\rData analysis:\t\t[77%]\rData analysis:\t\t[78%]\rData analysis:\t\t[80%]\rData analysis:\t\t[82%]\rData analysis:\t\t[83%]\rData analysis:\t\t[85%]\rData analysis:\t\t[86%]\rData analysis:\t\t[88%]\rData analysis:\t\t[89%]\rData analysis:\t\t[91%]\rData analysis:\t\t[92%]\rData analysis:\t\t[94%]\rData analysis:\t\t[95%]\rData analysis:\t\t[97%]\rData analysis:\t\t[99%]\rData analysis:\t\t[100%]\r",
+"case": "bright_mp3_128__-v-m0"
+},
+{
+"args": [
+"-m40",
+"testdata/bright_mp3_128.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[bright_mp3_128.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[63%]\rData analysis:\t\t[100%]\r",
+"case": "bright_mp3_128__-m40"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/bright_mp3_64.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[bright_mp3_64.flac]\nDetected average hi-boundary frequency: 1.369388e+04 Hz\nDetected average lo-boundary frequency: 1.240112e+04 Hz\nDetected average hi-cut frequency: 1.617175e+04 Hz\nDetected average lo-cut frequency: 1.171450e+04 Hz\nMaximum probablis boundary frequency: 1.197500e+04 Hz\nCoefficient of nonlinearity of a phase: 1.174173e-01\nFirst order smothness: 1.000000e+00\nSecond order smothness: 5.000000e-01\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\r",
+"case": "bright_mp3_64__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/bright_mp3_64.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[bright_mp3_64.flac]\nDetected average hi-boundary frequency: 1.738563e+04 Hz\nDetected average lo-boundary frequency: 1.188518e+04 Hz\nDetected average hi-cut frequency: 1.620005e+04 Hz\nDetected average lo-cut frequency: 1.168323e+04 Hz\nMaximum probablis boundary frequency: 1.184000e+04 Hz\nCoefficient of nonlinearity of a phase: 5.647596e-02\nFirst order smothness: 8.615385e-01\nSecond order smothness: 6.769231e-01\n\n------------------------------------------------------------\nThis track looks like MPEG with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[1%]\rData analysis:\t\t[3%]\rData analysis:\t\t[4%]\rData analysis:\t\t[6%]\rData analysis:\t\t[7%]\rData analysis:\t\t[9%]\rData analysis:\t\t[10%]\rData analysis:\t\t[12%]\rData analysis:\t\t[13%]\rData analysis:\t\t[15%]\rData analysis:\t\t[17%]\rData analysis:\t\t[18%]\rData analysis:\t\t[20%]\rData analysis:\t\t[21%]\rData analysis:\t\t[23%]\rData analysis:\t\t[24%]\rData analysis:\t\t[26%]\rData analysis:\t\t[27%]\rData analysis:\t\t[29%]\rData analysis:\t\t[30%]\rData analysis:\t\t[32%]\rData analysis:\t\t[34%]\rData analysis:\t\t[35%]\rData analysis:\t\t[37%]\rData analysis:\t\t[38%]\rData analysis:\t\t[40%]\rData analysis:\t\t[41%]\rData analysis:\t\t[43%]\rData analysis:\t\t[44%]\rData analysis:\t\t[46%]\rData analysis:\t\t[47%]\rData analysis:\t\t[49%]\rData analysis:\t\t[51%]\rData analysis:\t\t[52%]\rData analysis:\t\t[54%]\rData analysis:\t\t[55%]\rData analysis:\t\t[57%]\rData analysis:\t\t[58%]\rData analysis:\t\t[60%]\rData analysis:\t\t[61%]\rData analysis:\t\t[63%]\rData analysis:\t\t[65%]\rData analysis:\t\t[66%]\rData analysis:\t\t[68%]\rData analysis:\t\t[69%]\rData analysis:\t\t[71%]\rData analysis:\t\t[72%]\rData analysis:\t\t[74%]\rData analysis:\t\t[75%]\rData analysis:\t\t[77%]\rData analysis:\t\t[78%]\rData analysis:\t\t[80%]\rData analysis:\t\t[82%]\rData analysis:\t\t[83%]\rData analysis:\t\t[85%]\rData analysis:\t\t[86%]\rData analysis:\t\t[88%]\rData analysis:\t\t[89%]\rData analysis:\t\t[91%]\rData analysis:\t\t[92%]\rData analysis:\t\t[94%]\rData analysis:\t\t[95%]\rData analysis:\t\t[97%]\rData analysis:\t\t[99%]\rData analysis:\t\t[100%]\r",
+"case": "bright_mp3_64__-v-m0"
+},
+{
+"args": [
+"-m40",
+"testdata/bright_mp3_64.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[bright_mp3_64.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[63%]\rData analysis:\t\t[100%]\r",
+"case": "bright_mp3_64__-m40"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/bright_opus_64.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[bright_opus_64.flac]\nDetected average hi-boundary frequency: 2.101738e+04 Hz\nDetected average lo-boundary frequency: 1.739667e+04 Hz\nDetected average hi-cut frequency: 2.146588e+04 Hz\nDetected average lo-cut frequency: 2.082650e+04 Hz\nMaximum probablis boundary frequency: 2.101900e+04 Hz\nCoefficient of nonlinearity of a phase: 8.622995e-01\nFirst order smothness: 7.500000e-01\nSecond order smothness: 7.500000e-01\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\r",
+"case": "bright_opus_64__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/bright_opus_64.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[bright_opus_64.flac]\nDetected average hi-boundary frequency: 2.106375e+04 Hz\nDetected average lo-boundary frequency: 1.900735e+04 Hz\nDetected average hi-cut frequency: 2.134003e+04 Hz\nDetected average lo-cut frequency: 2.078719e+04 Hz\nMaximum probablis boundary frequency: 2.101400e+04 Hz\nCoefficient of nonlinearity of a phase: 2.223837e-01\nFirst order smothness: 7.076923e-01\nSecond order smothness: 6.615385e-01\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[1%]\rData analysis:\t\t[3%]\rData analysis:\t\t[4%]\rData analysis:\t\t[6%]\rData analysis:\t\t[7%]\rData analysis:\t\t[9%]\rData analysis:\t\t[10%]\rData analysis:\t\t[12%]\rData analysis:\t\t[13%]\rData analysis:\t\t[15%]\rData analysis:\t\t[17%]\rData analysis:\t\t[18%]\rData analysis:\t\t[20%]\rData analysis:\t\t[21%]\rData analysis:\t\t[23%]\rData analysis:\t\t[24%]\rData analysis:\t\t[26%]\rData analysis:\t\t[27%]\rData analysis:\t\t[29%]\rData analysis:\t\t[30%]\rData analysis:\t\t[32%]\rData analysis:\t\t[34%]\rData analysis:\t\t[35%]\rData analysis:\t\t[37%]\rData analysis:\t\t[38%]\rData analysis:\t\t[40%]\rData analysis:\t\t[41%]\rData analysis:\t\t[43%]\rData analysis:\t\t[44%]\rData analysis:\t\t[46%]\rData analysis:\t\t[47%]\rData analysis:\t\t[49%]\rData analysis:\t\t[51%]\rData analysis:\t\t[52%]\rData analysis:\t\t[54%]\rData analysis:\t\t[55%]\rData analysis:\t\t[57%]\rData analysis:\t\t[58%]\rData analysis:\t\t[60%]\rData analysis:\t\t[61%]\rData analysis:\t\t[63%]\rData analysis:\t\t[65%]\rData analysis:\t\t[66%]\rData analysis:\t\t[68%]\rData analysis:\t\t[69%]\rData analysis:\t\t[71%]\rData analysis:\t\t[72%]\rData analysis:\t\t[74%]\rData analysis:\t\t[75%]\rData analysis:\t\t[77%]\rData analysis:\t\t[78%]\rData analysis:\t\t[80%]\rData analysis:\t\t[82%]\rData analysis:\t\t[83%]\rData analysis:\t\t[85%]\rData analysis:\t\t[86%]\rData analysis:\t\t[88%]\rData analysis:\t\t[89%]\rData analysis:\t\t[91%]\rData analysis:\t\t[92%]\rData analysis:\t\t[94%]\rData analysis:\t\t[95%]\rData analysis:\t\t[97%]\rData analysis:\t\t[99%]\rData analysis:\t\t[100%]\r",
+"case": "bright_opus_64__-v-m0"
+},
+{
+"args": [
+"-m40",
+"testdata/bright_opus_64.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[bright_opus_64.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[63%]\rData analysis:\t\t[100%]\r",
+"case": "bright_opus_64__-m40"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/busy.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[busy.flac]\nDetected average hi-boundary frequency: 2.048825e+04 Hz\nDetected average lo-boundary frequency: 1.367200e+04 Hz\nDetected average hi-cut frequency: 2.021738e+04 Hz\nDetected average lo-cut frequency: 3.041000e+03 Hz\nMaximum probablis boundary frequency: 2.066900e+04 Hz\nCoefficient of nonlinearity of a phase: 2.173461e+00\nFirst order smothness: 6.250000e-01\nSecond order smothness: 1.250000e-01\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\r",
+"case": "busy__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/busy.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[busy.flac]\nDetected average hi-boundary frequency: 2.017406e+04 Hz\nDetected average lo-boundary frequency: 1.477442e+04 Hz\nDetected average hi-cut frequency: 2.065992e+04 Hz\nDetected average lo-cut frequency: 4.440200e+03 Hz\nMaximum probablis boundary frequency: 2.135300e+04 Hz\nCoefficient of nonlinearity of a phase: 1.233614e+00\nFirst order smothness: 3.692308e-01\nSecond order smothness: 3.076923e-01\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[1%]\rData analysis:\t\t[3%]\rData analysis:\t\t[4%]\rData analysis:\t\t[6%]\rData analysis:\t\t[7%]\rData analysis:\t\t[9%]\rData analysis:\t\t[10%]\rData analysis:\t\t[12%]\rData analysis:\t\t[13%]\rData analysis:\t\t[15%]\rData analysis:\t\t[17%]\rData analysis:\t\t[18%]\rData analysis:\t\t[20%]\rData analysis:\t\t[21%]\rData analysis:\t\t[23%]\rData analysis:\t\t[24%]\rData analysis:\t\t[26%]\rData analysis:\t\t[27%]\rData analysis:\t\t[29%]\rData analysis:\t\t[30%]\rData analysis:\t\t[32%]\rData analysis:\t\t[34%]\rData analysis:\t\t[35%]\rData analysis:\t\t[37%]\rData analysis:\t\t[38%]\rData analysis:\t\t[40%]\rData analysis:\t\t[41%]\rData analysis:\t\t[43%]\rData analysis:\t\t[44%]\rData analysis:\t\t[46%]\rData analysis:\t\t[47%]\rData analysis:\t\t[49%]\rData analysis:\t\t[51%]\rData analysis:\t\t[52%]\rData analysis:\t\t[54%]\rData analysis:\t\t[55%]\rData analysis:\t\t[57%]\rData analysis:\t\t[58%]\rData analysis:\t\t[60%]\rData analysis:\t\t[61%]\rData analysis:\t\t[63%]\rData analysis:\t\t[65%]\rData analysis:\t\t[66%]\rData analysis:\t\t[68%]\rData analysis:\t\t[69%]\rData analysis:\t\t[71%]\rData analysis:\t\t[72%]\rData analysis:\t\t[74%]\rData analysis:\t\t[75%]\rData analysis:\t\t[77%]\rData analysis:\t\t[78%]\rData analysis:\t\t[80%]\rData analysis:\t\t[82%]\rData analysis:\t\t[83%]\rData analysis:\t\t[85%]\rData analysis:\t\t[86%]\rData analysis:\t\t[88%]\rData analysis:\t\t[89%]\rData analysis:\t\t[91%]\rData analysis:\t\t[92%]\rData analysis:\t\t[94%]\rData analysis:\t\t[95%]\rData analysis:\t\t[97%]\rData analysis:\t\t[99%]\rData analysis:\t\t[100%]\r",
+"case": "busy__-v-m0"
+},
+{
+"args": [
+"-m40",
+"testdata/busy.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[busy.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[63%]\rData analysis:\t\t[100%]\r",
+"case": "busy__-m40"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/busy_aac_96.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[busy_aac_96.flac]\nDetected average hi-boundary frequency: 1.754838e+04 Hz\nDetected average lo-boundary frequency: 1.596886e+04 Hz\nDetected average hi-cut frequency: 1.869038e+04 Hz\nDetected average lo-cut frequency: 1.580800e+04 Hz\nMaximum probablis boundary frequency: 1.633000e+04 Hz\nCoefficient of nonlinearity of a phase: 9.200068e-02\nFirst order smothness: 8.750000e-01\nSecond order smothness: 8.750000e-01\n\n------------------------------------------------------------\nCould not qualify the source of this track.\n\n",
+"stderr": "Data analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\r",
+"case": "busy_aac_96__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/busy_aac_96.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[busy_aac_96.flac]\nDetected average hi-boundary frequency: 1.776642e+04 Hz\nDetected average lo-boundary frequency: 1.564211e+04 Hz\nDetected average hi-cut frequency: 1.814526e+04 Hz\nDetected average lo-cut frequency: 1.584393e+04 Hz\nMaximum probablis boundary frequency: 1.588300e+04 Hz\nCoefficient of nonlinearity of a phase: 8.678217e-03\nFirst order smothness: 9.692308e-01\nSecond order smothness: 8.461538e-01\n\n------------------------------------------------------------\nThis track looks like MPEG with probability 94%\n\n",
+"stderr": "Data analysis:\t\t[1%]\rData analysis:\t\t[3%]\rData analysis:\t\t[4%]\rData analysis:\t\t[6%]\rData analysis:\t\t[7%]\rData analysis:\t\t[9%]\rData analysis:\t\t[10%]\rData analysis:\t\t[12%]\rData analysis:\t\t[13%]\rData analysis:\t\t[15%]\rData analysis:\t\t[17%]\rData analysis:\t\t[18%]\rData analysis:\t\t[20%]\rData analysis:\t\t[21%]\rData analysis:\t\t[23%]\rData analysis:\t\t[24%]\rData analysis:\t\t[26%]\rData analysis:\t\t[27%]\rData analysis:\t\t[29%]\rData analysis:\t\t[30%]\rData analysis:\t\t[32%]\rData analysis:\t\t[34%]\rData analysis:\t\t[35%]\rData analysis:\t\t[37%]\rData analysis:\t\t[38%]\rData analysis:\t\t[40%]\rData analysis:\t\t[41%]\rData analysis:\t\t[43%]\rData analysis:\t\t[44%]\rData analysis:\t\t[46%]\rData analysis:\t\t[47%]\rData analysis:\t\t[49%]\rData analysis:\t\t[51%]\rData analysis:\t\t[52%]\rData analysis:\t\t[54%]\rData analysis:\t\t[55%]\rData analysis:\t\t[57%]\rData analysis:\t\t[58%]\rData analysis:\t\t[60%]\rData analysis:\t\t[61%]\rData analysis:\t\t[63%]\rData analysis:\t\t[65%]\rData analysis:\t\t[66%]\rData analysis:\t\t[68%]\rData analysis:\t\t[69%]\rData analysis:\t\t[71%]\rData analysis:\t\t[72%]\rData analysis:\t\t[74%]\rData analysis:\t\t[75%]\rData analysis:\t\t[77%]\rData analysis:\t\t[78%]\rData analysis:\t\t[80%]\rData analysis:\t\t[82%]\rData analysis:\t\t[83%]\rData analysis:\t\t[85%]\rData analysis:\t\t[86%]\rData analysis:\t\t[88%]\rData analysis:\t\t[89%]\rData analysis:\t\t[91%]\rData analysis:\t\t[92%]\rData analysis:\t\t[94%]\rData analysis:\t\t[95%]\rData analysis:\t\t[97%]\rData analysis:\t\t[99%]\rData analysis:\t\t[100%]\r",
+"case": "busy_aac_96__-v-m0"
+},
+{
+"args": [
+"-m40",
+"testdata/busy_aac_96.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[busy_aac_96.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[63%]\rData analysis:\t\t[100%]\r",
+"case": "busy_aac_96__-m40"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/busy_mp3_128.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[busy_mp3_128.flac]\nDetected average hi-boundary frequency: 1.861675e+04 Hz\nDetected average lo-boundary frequency: 1.725829e+04 Hz\nDetected average hi-cut frequency: 1.971838e+04 Hz\nDetected average lo-cut frequency: 1.718675e+04 Hz\nMaximum probablis boundary frequency: 1.721800e+04 Hz\nCoefficient of nonlinearity of a phase: 1.417392e-01\nFirst order smothness: 8.750000e-01\nSecond order smothness: 5.000000e-01\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\r",
+"case": "busy_mp3_128__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/busy_mp3_128.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[busy_mp3_128.flac]\nDetected average hi-boundary frequency: 1.825438e+04 Hz\nDetected average lo-boundary frequency: 1.628088e+04 Hz\nDetected average hi-cut frequency: 1.878635e+04 Hz\nDetected average lo-cut frequency: 1.713293e+04 Hz\nMaximum probablis boundary frequency: 1.738500e+04 Hz\nCoefficient of nonlinearity of a phase: 1.753873e-02\nFirst order smothness: 9.076923e-01\nSecond order smothness: 6.923077e-01\n\n------------------------------------------------------------\nThis track looks like MPEG with probability 94%\n\n",
+"stderr": "Data analysis:\t\t[1%]\rData analysis:\t\t[3%]\rData analysis:\t\t[4%]\rData analysis:\t\t[6%]\rData analysis:\t\t[7%]\rData analysis:\t\t[9%]\rData analysis:\t\t[10%]\rData analysis:\t\t[12%]\rData analysis:\t\t[13%]\rData analysis:\t\t[15%]\rData analysis:\t\t[17%]\rData analysis:\t\t[18%]\rData analysis:\t\t[20%]\rData analysis:\t\t[21%]\rData analysis:\t\t[23%]\rData analysis:\t\t[24%]\rData analysis:\t\t[26%]\rData analysis:\t\t[27%]\rData analysis:\t\t[29%]\rData analysis:\t\t[30%]\rData analysis:\t\t[32%]\rData analysis:\t\t[34%]\rData analysis:\t\t[35%]\rData analysis:\t\t[37%]\rData analysis:\t\t[38%]\rData analysis:\t\t[40%]\rData analysis:\t\t[41%]\rData analysis:\t\t[43%]\rData analysis:\t\t[44%]\rData analysis:\t\t[46%]\rData analysis:\t\t[47%]\rData analysis:\t\t[49%]\rData analysis:\t\t[51%]\rData analysis:\t\t[52%]\rData analysis:\t\t[54%]\rData analysis:\t\t[55%]\rData analysis:\t\t[57%]\rData analysis:\t\t[58%]\rData analysis:\t\t[60%]\rData analysis:\t\t[61%]\rData analysis:\t\t[63%]\rData analysis:\t\t[65%]\rData analysis:\t\t[66%]\rData analysis:\t\t[68%]\rData analysis:\t\t[69%]\rData analysis:\t\t[71%]\rData analysis:\t\t[72%]\rData analysis:\t\t[74%]\rData analysis:\t\t[75%]\rData analysis:\t\t[77%]\rData analysis:\t\t[78%]\rData analysis:\t\t[80%]\rData analysis:\t\t[82%]\rData analysis:\t\t[83%]\rData analysis:\t\t[85%]\rData analysis:\t\t[86%]\rData analysis:\t\t[88%]\rData analysis:\t\t[89%]\rData analysis:\t\t[91%]\rData analysis:\t\t[92%]\rData analysis:\t\t[94%]\rData analysis:\t\t[95%]\rData analysis:\t\t[97%]\rData analysis:\t\t[99%]\rData analysis:\t\t[100%]\r",
+"case": "busy_mp3_128__-v-m0"
+},
+{
+"args": [
+"-m40",
+"testdata/busy_mp3_128.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[busy_mp3_128.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[63%]\rData analysis:\t\t[100%]\r",
+"case": "busy_mp3_128__-m40"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/busy_mp3_64.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[busy_mp3_64.flac]\nDetected average hi-boundary frequency: 1.432375e+04 Hz\nDetected average lo-boundary frequency: 1.161117e+04 Hz\nDetected average hi-cut frequency: 1.557125e+04 Hz\nDetected average lo-cut frequency: 1.161483e+04 Hz\nMaximum probablis boundary frequency: 1.201300e+04 Hz\nCoefficient of nonlinearity of a phase: 1.286804e-01\nFirst order smothness: 7.500000e-01\nSecond order smothness: 7.500000e-01\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\r",
+"case": "busy_mp3_64__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/busy_mp3_64.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[busy_mp3_64.flac]\nDetected average hi-boundary frequency: 1.493668e+04 Hz\nDetected average lo-boundary frequency: 1.157284e+04 Hz\nDetected average hi-cut frequency: 1.581891e+04 Hz\nDetected average lo-cut frequency: 1.163090e+04 Hz\nMaximum probablis boundary frequency: 1.186200e+04 Hz\nCoefficient of nonlinearity of a phase: 6.295464e-02\nFirst order smothness: 8.769231e-01\nSecond order smothness: 6.307692e-01\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[1%]\rData analysis:\t\t[3%]\rData analysis:\t\t[4%]\rData analysis:\t\t[6%]\rData analysis:\t\t[7%]\rData analysis:\t\t[9%]\rData analysis:\t\t[10%]\rData analysis:\t\t[12%]\rData analysis:\t\t[13%]\rData analysis:\t\t[15%]\rData analysis:\t\t[17%]\rData analysis:\t\t[18%]\rData analysis:\t\t[20%]\rData analysis:\t\t[21%]\rData analysis:\t\t[23%]\rData analysis:\t\t[24%]\rData analysis:\t\t[26%]\rData analysis:\t\t[27%]\rData analysis:\t\t[29%]\rData analysis:\t\t[30%]\rData analysis:\t\t[32%]\rData analysis:\t\t[34%]\rData analysis:\t\t[35%]\rData analysis:\t\t[37%]\rData analysis:\t\t[38%]\rData analysis:\t\t[40%]\rData analysis:\t\t[41%]\rData analysis:\t\t[43%]\rData analysis:\t\t[44%]\rData analysis:\t\t[46%]\rData analysis:\t\t[47%]\rData analysis:\t\t[49%]\rData analysis:\t\t[51%]\rData analysis:\t\t[52%]\rData analysis:\t\t[54%]\rData analysis:\t\t[55%]\rData analysis:\t\t[57%]\rData analysis:\t\t[58%]\rData analysis:\t\t[60%]\rData analysis:\t\t[61%]\rData analysis:\t\t[63%]\rData analysis:\t\t[65%]\rData analysis:\t\t[66%]\rData analysis:\t\t[68%]\rData analysis:\t\t[69%]\rData analysis:\t\t[71%]\rData analysis:\t\t[72%]\rData analysis:\t\t[74%]\rData analysis:\t\t[75%]\rData analysis:\t\t[77%]\rData analysis:\t\t[78%]\rData analysis:\t\t[80%]\rData analysis:\t\t[82%]\rData analysis:\t\t[83%]\rData analysis:\t\t[85%]\rData analysis:\t\t[86%]\rData analysis:\t\t[88%]\rData analysis:\t\t[89%]\rData analysis:\t\t[91%]\rData analysis:\t\t[92%]\rData analysis:\t\t[94%]\rData analysis:\t\t[95%]\rData analysis:\t\t[97%]\rData analysis:\t\t[99%]\rData analysis:\t\t[100%]\r",
+"case": "busy_mp3_64__-v-m0"
+},
+{
+"args": [
+"-m40",
+"testdata/busy_mp3_64.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[busy_mp3_64.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[63%]\rData analysis:\t\t[100%]\r",
+"case": "busy_mp3_64__-m40"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/busy_opus_64.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[busy_opus_64.flac]\nDetected average hi-boundary frequency: 2.104475e+04 Hz\nDetected average lo-boundary frequency: 1.865325e+04 Hz\nDetected average hi-cut frequency: 2.126225e+04 Hz\nDetected average lo-cut frequency: 2.080500e+04 Hz\nMaximum probablis boundary frequency: 2.093800e+04 Hz\nCoefficient of nonlinearity of a phase: 9.367828e-01\nFirst order smothness: 1.000000e+00\nSecond order smothness: 7.500000e-01\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 43%\n\n",
+"stderr": "Data analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\r",
+"case": "busy_opus_64__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/busy_opus_64.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[busy_opus_64.flac]\nDetected average hi-boundary frequency: 2.110632e+04 Hz\nDetected average lo-boundary frequency: 1.932336e+04 Hz\nDetected average hi-cut frequency: 2.138234e+04 Hz\nDetected average lo-cut frequency: 2.082492e+04 Hz\nMaximum probablis boundary frequency: 2.100800e+04 Hz\nCoefficient of nonlinearity of a phase: 6.186413e-01\nFirst order smothness: 6.923077e-01\nSecond order smothness: 7.538462e-01\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 87%\n\n",
+"stderr": "Data analysis:\t\t[1%]\rData analysis:\t\t[3%]\rData analysis:\t\t[4%]\rData analysis:\t\t[6%]\rData analysis:\t\t[7%]\rData analysis:\t\t[9%]\rData analysis:\t\t[10%]\rData analysis:\t\t[12%]\rData analysis:\t\t[13%]\rData analysis:\t\t[15%]\rData analysis:\t\t[17%]\rData analysis:\t\t[18%]\rData analysis:\t\t[20%]\rData analysis:\t\t[21%]\rData analysis:\t\t[23%]\rData analysis:\t\t[24%]\rData analysis:\t\t[26%]\rData analysis:\t\t[27%]\rData analysis:\t\t[29%]\rData analysis:\t\t[30%]\rData analysis:\t\t[32%]\rData analysis:\t\t[34%]\rData analysis:\t\t[35%]\rData analysis:\t\t[37%]\rData analysis:\t\t[38%]\rData analysis:\t\t[40%]\rData analysis:\t\t[41%]\rData analysis:\t\t[43%]\rData analysis:\t\t[44%]\rData analysis:\t\t[46%]\rData analysis:\t\t[47%]\rData analysis:\t\t[49%]\rData analysis:\t\t[51%]\rData analysis:\t\t[52%]\rData analysis:\t\t[54%]\rData analysis:\t\t[55%]\rData analysis:\t\t[57%]\rData analysis:\t\t[58%]\rData analysis:\t\t[60%]\rData analysis:\t\t[61%]\rData analysis:\t\t[63%]\rData analysis:\t\t[65%]\rData analysis:\t\t[66%]\rData analysis:\t\t[68%]\rData analysis:\t\t[69%]\rData analysis:\t\t[71%]\rData analysis:\t\t[72%]\rData analysis:\t\t[74%]\rData analysis:\t\t[75%]\rData analysis:\t\t[77%]\rData analysis:\t\t[78%]\rData analysis:\t\t[80%]\rData analysis:\t\t[82%]\rData analysis:\t\t[83%]\rData analysis:\t\t[85%]\rData analysis:\t\t[86%]\rData analysis:\t\t[88%]\rData analysis:\t\t[89%]\rData analysis:\t\t[91%]\rData analysis:\t\t[92%]\rData analysis:\t\t[94%]\rData analysis:\t\t[95%]\rData analysis:\t\t[97%]\rData analysis:\t\t[99%]\rData analysis:\t\t[100%]\r",
+"case": "busy_opus_64__-v-m0"
+},
+{
+"args": [
+"-m40",
+"testdata/busy_opus_64.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[busy_opus_64.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[63%]\rData analysis:\t\t[100%]\r",
+"case": "busy_opus_64__-m40"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/mono16.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[mono16.flac]\nDetected average hi-boundary frequency: 2.072482e+04 Hz\nDetected average lo-boundary frequency: 1.058509e+04 Hz\nDetected average hi-cut frequency: 2.101555e+04 Hz\nDetected average lo-cut frequency: 1.178500e+03 Hz\nMaximum probablis boundary frequency: 2.126100e+04 Hz\nCoefficient of nonlinearity of a phase: 3.114270e+00\nFirst order smothness: 1.000000e+00\nSecond order smothness: 1.818182e-01\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[9%]\rData analysis:\t\t[18%]\rData analysis:\t\t[27%]\rData analysis:\t\t[37%]\rData analysis:\t\t[46%]\rData analysis:\t\t[55%]\rData analysis:\t\t[65%]\rData analysis:\t\t[74%]\rData analysis:\t\t[83%]\rData analysis:\t\t[92%]\rData analysis:\t\t[100%]\r",
+"case": "mono16__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/mono16.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[mono16.flac]\nDetected average hi-boundary frequency: 2.046172e+04 Hz\nDetected average lo-boundary frequency: 1.437839e+04 Hz\nDetected average hi-cut frequency: 2.081091e+04 Hz\nDetected average lo-cut frequency: 3.784556e+03 Hz\nMaximum probablis boundary frequency: 2.126100e+04 Hz\nCoefficient of nonlinearity of a phase: 2.958910e+00\nFirst order smothness: 1.000000e+00\nSecond order smothness: 1.666667e-01\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[1%]\rData analysis:\t\t[3%]\rData analysis:\t\t[5%]\rData analysis:\t\t[7%]\rData analysis:\t\t[9%]\rData analysis:\t\t[11%]\rData analysis:\t\t[13%]\rData analysis:\t\t[14%]\rData analysis:\t\t[16%]\rData analysis:\t\t[18%]\rData analysis:\t\t[20%]\rData analysis:\t\t[22%]\rData analysis:\t\t[24%]\rData analysis:\t\t[26%]\rData analysis:\t\t[27%]\rData analysis:\t\t[29%]\rData analysis:\t\t[31%]\rData analysis:\t\t[33%]\rData analysis:\t\t[35%]\rData analysis:\t\t[37%]\rData analysis:\t\t[39%]\rData analysis:\t\t[40%]\rData analysis:\t\t[42%]\rData analysis:\t\t[44%]\rData analysis:\t\t[46%]\rData analysis:\t\t[48%]\rData analysis:\t\t[50%]\rData analysis:\t\t[52%]\rData analysis:\t\t[53%]\rData analysis:\t\t[55%]\rData analysis:\t\t[57%]\rData analysis:\t\t[59%]\rData analysis:\t\t[61%]\rData analysis:\t\t[63%]\rData analysis:\t\t[65%]\rData analysis:\t\t[66%]\rData analysis:\t\t[68%]\rData analysis:\t\t[70%]\rData analysis:\t\t[72%]\rData analysis:\t\t[74%]\rData analysis:\t\t[76%]\rData analysis:\t\t[78%]\rData analysis:\t\t[79%]\rData analysis:\t\t[81%]\rData analysis:\t\t[83%]\rData analysis:\t\t[85%]\rData analysis:\t\t[87%]\rData analysis:\t\t[89%]\rData analysis:\t\t[91%]\rData analysis:\t\t[92%]\rData analysis:\t\t[94%]\rData analysis:\t\t[96%]\rData analysis:\t\t[98%]\rData analysis:\t\t[100%]\r",
+"case": "mono16__-v-m0"
+},
+{
+"args": [
+"-m40",
+"testdata/mono16.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[mono16.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[39%]\rData analysis:\t\t[78%]\rData analysis:\t\t[100%]\r",
+"case": "mono16__-m40"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/rate48k.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[rate48k.flac]\nDetected average hi-boundary frequency: 2.259000e+04 Hz\nDetected average lo-boundary frequency: 1.492133e+04 Hz\nDetected average hi-cut frequency: 2.189271e+04 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.268700e+04 Hz\nCoefficient of nonlinearity of a phase: 2.412017e+00\nFirst order smothness: 4.285714e-01\nSecond order smothness: 0.000000e+00\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[15%]\rData analysis:\t\t[30%]\rData analysis:\t\t[46%]\rData analysis:\t\t[61%]\rData analysis:\t\t[76%]\rData analysis:\t\t[92%]\rData analysis:\t\t[100%]\r",
+"case": "rate48k__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/rate48k.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[rate48k.flac]\nDetected average hi-boundary frequency: 2.235937e+04 Hz\nDetected average lo-boundary frequency: 1.454129e+04 Hz\nDetected average hi-cut frequency: 2.223102e+04 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.299800e+04 Hz\nCoefficient of nonlinearity of a phase: 2.412017e+00\nFirst order smothness: 3.559322e-01\nSecond order smothness: 0.000000e+00\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[1%]\rData analysis:\t\t[3%]\rData analysis:\t\t[5%]\rData analysis:\t\t[6%]\rData analysis:\t\t[8%]\rData analysis:\t\t[10%]\rData analysis:\t\t[11%]\rData analysis:\t\t[13%]\rData analysis:\t\t[15%]\rData analysis:\t\t[17%]\rData analysis:\t\t[18%]\rData analysis:\t\t[20%]\rData analysis:\t\t[22%]\rData analysis:\t\t[23%]\rData analysis:\t\t[25%]\rData analysis:\t\t[27%]\rData analysis:\t\t[29%]\rData analysis:\t\t[30%]\rData analysis:\t\t[32%]\rData analysis:\t\t[34%]\rData analysis:\t\t[35%]\rData analysis:\t\t[37%]\rData analysis:\t\t[39%]\rData analysis:\t\t[40%]\rData analysis:\t\t[42%]\rData analysis:\t\t[44%]\rData analysis:\t\t[46%]\rData analysis:\t\t[47%]\rData analysis:\t\t[49%]\rData analysis:\t\t[51%]\rData analysis:\t\t[52%]\rData analysis:\t\t[54%]\rData analysis:\t\t[56%]\rData analysis:\t\t[58%]\rData analysis:\t\t[59%]\rData analysis:\t\t[61%]\rData analysis:\t\t[63%]\rData analysis:\t\t[64%]\rData analysis:\t\t[66%]\rData analysis:\t\t[68%]\rData analysis:\t\t[69%]\rData analysis:\t\t[71%]\rData analysis:\t\t[73%]\rData analysis:\t\t[75%]\rData analysis:\t\t[76%]\rData analysis:\t\t[78%]\rData analysis:\t\t[80%]\rData analysis:\t\t[81%]\rData analysis:\t\t[83%]\rData analysis:\t\t[85%]\rData analysis:\t\t[87%]\rData analysis:\t\t[88%]\rData analysis:\t\t[90%]\rData analysis:\t\t[92%]\rData analysis:\t\t[93%]\rData analysis:\t\t[95%]\rData analysis:\t\t[97%]\rData analysis:\t\t[98%]\rData analysis:\t\t[100%]\r",
+"case": "rate48k__-v-m0"
+},
+{
+"args": [
+"-m40",
+"testdata/rate48k.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[rate48k.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[69%]\rData analysis:\t\t[100%]\r",
+"case": "rate48k__-m40"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/silence.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[silence.flac]\nDetected average hi-boundary frequency: 0.000000e+00 Hz\nDetected average lo-boundary frequency: 0.000000e+00 Hz\nDetected average hi-cut frequency: 0.000000e+00 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.989900e+04 Hz\nCoefficient of nonlinearity of a phase: 1.000000e+01\nFirst order smothness: nan\nSecond order smothness: nan\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[8%]\rData analysis:\t\t[16%]\rData analysis:\t\t[25%]\rData analysis:\t\t[33%]\rData analysis:\t\t[41%]\rData analysis:\t\t[50%]\rData analysis:\t\t[58%]\rData analysis:\t\t[66%]\rData analysis:\t\t[75%]\rData analysis:\t\t[83%]\rData analysis:\t\t[91%]\rData analysis:\t\t[100%]\r",
+"case": "silence__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/silence.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[silence.flac]\nDetected average hi-boundary frequency: 0.000000e+00 Hz\nDetected average lo-boundary frequency: 0.000000e+00 Hz\nDetected average hi-cut frequency: 0.000000e+00 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.989900e+04 Hz\nCoefficient of nonlinearity of a phase: 1.000000e+01\nFirst order smothness: nan\nSecond order smothness: nan\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[0%]\rData analysis:\t\t[1%]\rData analysis:\t\t[2%]\rData analysis:\t\t[3%]\rData analysis:\t\t[4%]\rData analysis:\t\t[5%]\rData analysis:\t\t[6%]\rData analysis:\t\t[7%]\rData analysis:\t\t[8%]\rData analysis:\t\t[9%]\rData analysis:\t\t[10%]\rData analysis:\t\t[11%]\rData analysis:\t\t[12%]\rData analysis:\t\t[13%]\rData analysis:\t\t[13%]\rData analysis:\t\t[14%]\rData analysis:\t\t[15%]\rData analysis:\t\t[16%]\rData analysis:\t\t[17%]\rData analysis:\t\t[18%]\rData analysis:\t\t[19%]\rData analysis:\t\t[20%]\rData analysis:\t\t[21%]\rData analysis:\t\t[22%]\rData analysis:\t\t[23%]\rData analysis:\t\t[24%]\rData analysis:\t\t[25%]\rData analysis:\t\t[26%]\rData analysis:\t\t[26%]\rData analysis:\t\t[27%]\rData analysis:\t\t[28%]\rData analysis:\t\t[29%]\rData analysis:\t\t[30%]\rData analysis:\t\t[31%]\rData analysis:\t\t[32%]\rData analysis:\t\t[33%]\rData analysis:\t\t[34%]\rData analysis:\t\t[35%]\rData analysis:\t\t[36%]\rData analysis:\t\t[37%]\rData analysis:\t\t[38%]\rData analysis:\t\t[39%]\rData analysis:\t\t[39%]\rData analysis:\t\t[40%]\rData analysis:\t\t[41%]\rData analysis:\t\t[42%]\rData analysis:\t\t[43%]\rData analysis:\t\t[44%]\rData analysis:\t\t[45%]\rData analysis:\t\t[46%]\rData analysis:\t\t[47%]\rData analysis:\t\t[48%]\rData analysis:\t\t[49%]\rData analysis:\t\t[50%]\rData analysis:\t\t[51%]\rData analysis:\t\t[52%]\rData analysis:\t\t[52%]\rData analysis:\t\t[53%]\rData analysis:\t\t[54%]\rData analysis:\t\t[55%]\rData analysis:\t\t[56%]\rData analysis:\t\t[57%]\rData analysis:\t\t[58%]\rData analysis:\t\t[59%]\rData analysis:\t\t[60%]\rData analysis:\t\t[61%]\rData analysis:\t\t[62%]\rData analysis:\t\t[63%]\rData analysis:\t\t[64%]\rData analysis:\t\t[65%]\rData analysis:\t\t[65%]\rData analysis:\t\t[66%]\rData analysis:\t\t[67%]\rData analysis:\t\t[68%]\rData analysis:\t\t[69%]\rData analysis:\t\t[70%]\rData analysis:\t\t[71%]\rData analysis:\t\t[72%]\rData analysis:\t\t[73%]\rData analysis:\t\t[74%]\rData analysis:\t\t[75%]\rData analysis:\t\t[76%]\rData analysis:\t\t[77%]\rData analysis:\t\t[78%]\rData analysis:\t\t[78%]\rData analysis:\t\t[79%]\rData analysis:\t\t[80%]\rData analysis:\t\t[81%]\rData analysis:\t\t[82%]\rData analysis:\t\t[83%]\rData analysis:\t\t[84%]\rData analysis:\t\t[85%]\rData analysis:\t\t[86%]\rData analysis:\t\t[87%]\rData analysis:\t\t[88%]\rData analysis:\t\t[89%]\rData analysis:\t\t[90%]\rData analysis:\t\t[91%]\rData analysis:\t\t[91%]\rData analysis:\t\t[92%]\rData analysis:\t\t[93%]\rData analysis:\t\t[94%]\rData analysis:\t\t[95%]\rData analysis:\t\t[96%]\rData analysis:\t\t[97%]\rData analysis:\t\t[98%]\rData analysis:\t\t[99%]\rData analysis:\t\t[100%]\r",
+"case": "silence__-v-m0"
+},
+{
+"args": [
+"-m40",
+"testdata/silence.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[silence.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[38%]\rData analysis:\t\t[76%]\rData analysis:\t\t[100%]\r",
+"case": "silence__-m40"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/sine1k.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[sine1k.flac]\nDetected average hi-boundary frequency: 1.465242e+04 Hz\nDetected average lo-boundary frequency: 4.253667e+03 Hz\nDetected average hi-cut frequency: 1.705792e+04 Hz\nDetected average lo-cut frequency: 2.772818e+03 Hz\nMaximum probablis boundary frequency: 1.224400e+04 Hz\nCoefficient of nonlinearity of a phase: 4.285712e-02\nFirst order smothness: 1.000000e+00\nSecond order smothness: 9.166667e-01\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[8%]\rData analysis:\t\t[16%]\rData analysis:\t\t[25%]\rData analysis:\t\t[33%]\rData analysis:\t\t[41%]\rData analysis:\t\t[50%]\rData analysis:\t\t[58%]\rData analysis:\t\t[66%]\rData analysis:\t\t[75%]\rData analysis:\t\t[83%]\rData analysis:\t\t[91%]\rData analysis:\t\t[100%]\r",
+"case": "sine1k__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/sine1k.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[sine1k.flac]\nDetected average hi-boundary frequency: 1.589211e+04 Hz\nDetected average lo-boundary frequency: 6.195648e+03 Hz\nDetected average hi-cut frequency: 1.636489e+04 Hz\nDetected average lo-cut frequency: 2.844236e+03 Hz\nMaximum probablis boundary frequency: 2.154100e+04 Hz\nCoefficient of nonlinearity of a phase: 2.044953e-02\nFirst order smothness: 1.000000e+00\nSecond order smothness: 6.666667e-01\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 58%\n\n",
+"stderr": "Data analysis:\t\t[0%]\rData analysis:\t\t[1%]\rData analysis:\t\t[2%]\rData analysis:\t\t[3%]\rData analysis:\t\t[4%]\rData analysis:\t\t[5%]\rData analysis:\t\t[6%]\rData analysis:\t\t[7%]\rData analysis:\t\t[8%]\rData analysis:\t\t[9%]\rData analysis:\t\t[10%]\rData analysis:\t\t[11%]\rData analysis:\t\t[12%]\rData analysis:\t\t[13%]\rData analysis:\t\t[13%]\rData analysis:\t\t[14%]\rData analysis:\t\t[15%]\rData analysis:\t\t[16%]\rData analysis:\t\t[17%]\rData analysis:\t\t[18%]\rData analysis:\t\t[19%]\rData analysis:\t\t[20%]\rData analysis:\t\t[21%]\rData analysis:\t\t[22%]\rData analysis:\t\t[23%]\rData analysis:\t\t[24%]\rData analysis:\t\t[25%]\rData analysis:\t\t[26%]\rData analysis:\t\t[26%]\rData analysis:\t\t[27%]\rData analysis:\t\t[28%]\rData analysis:\t\t[29%]\rData analysis:\t\t[30%]\rData analysis:\t\t[31%]\rData analysis:\t\t[32%]\rData analysis:\t\t[33%]\rData analysis:\t\t[34%]\rData analysis:\t\t[35%]\rData analysis:\t\t[36%]\rData analysis:\t\t[37%]\rData analysis:\t\t[38%]\rData analysis:\t\t[39%]\rData analysis:\t\t[39%]\rData analysis:\t\t[40%]\rData analysis:\t\t[41%]\rData analysis:\t\t[42%]\rData analysis:\t\t[43%]\rData analysis:\t\t[44%]\rData analysis:\t\t[45%]\rData analysis:\t\t[46%]\rData analysis:\t\t[47%]\rData analysis:\t\t[48%]\rData analysis:\t\t[49%]\rData analysis:\t\t[50%]\rData analysis:\t\t[51%]\rData analysis:\t\t[52%]\rData analysis:\t\t[52%]\rData analysis:\t\t[53%]\rData analysis:\t\t[54%]\rData analysis:\t\t[55%]\rData analysis:\t\t[56%]\rData analysis:\t\t[57%]\rData analysis:\t\t[58%]\rData analysis:\t\t[59%]\rData analysis:\t\t[60%]\rData analysis:\t\t[61%]\rData analysis:\t\t[62%]\rData analysis:\t\t[63%]\rData analysis:\t\t[64%]\rData analysis:\t\t[65%]\rData analysis:\t\t[65%]\rData analysis:\t\t[66%]\rData analysis:\t\t[67%]\rData analysis:\t\t[68%]\rData analysis:\t\t[69%]\rData analysis:\t\t[70%]\rData analysis:\t\t[71%]\rData analysis:\t\t[72%]\rData analysis:\t\t[73%]\rData analysis:\t\t[74%]\rData analysis:\t\t[75%]\rData analysis:\t\t[76%]\rData analysis:\t\t[77%]\rData analysis:\t\t[78%]\rData analysis:\t\t[78%]\rData analysis:\t\t[79%]\rData analysis:\t\t[80%]\rData analysis:\t\t[81%]\rData analysis:\t\t[82%]\rData analysis:\t\t[83%]\rData analysis:\t\t[84%]\rData analysis:\t\t[85%]\rData analysis:\t\t[86%]\rData analysis:\t\t[87%]\rData analysis:\t\t[88%]\rData analysis:\t\t[89%]\rData analysis:\t\t[90%]\rData analysis:\t\t[91%]\rData analysis:\t\t[91%]\rData analysis:\t\t[92%]\rData analysis:\t\t[93%]\rData analysis:\t\t[94%]\rData analysis:\t\t[95%]\rData analysis:\t\t[96%]\rData analysis:\t\t[97%]\rData analysis:\t\t[98%]\rData analysis:\t\t[99%]\rData analysis:\t\t[100%]\r",
+"case": "sine1k__-v-m0"
+},
+{
+"args": [
+"-m40",
+"testdata/sine1k.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[sine1k.flac]\n\n------------------------------------------------------------\nThis track looks like MPEG with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[38%]\rData analysis:\t\t[76%]\rData analysis:\t\t[100%]\r",
+"case": "sine1k__-m40"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/sine_sweep.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[sine_sweep.flac]\nDetected average hi-boundary frequency: 1.267617e+04 Hz\nDetected average lo-boundary frequency: 9.746833e+03 Hz\nDetected average hi-cut frequency: 1.486117e+04 Hz\nDetected average lo-cut frequency: 1.093864e+04 Hz\nMaximum probablis boundary frequency: 2.071200e+04 Hz\nCoefficient of nonlinearity of a phase: 2.227921e-01\nFirst order smothness: 5.000000e-01\nSecond order smothness: 9.166667e-01\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[8%]\rData analysis:\t\t[16%]\rData analysis:\t\t[25%]\rData analysis:\t\t[33%]\rData analysis:\t\t[41%]\rData analysis:\t\t[50%]\rData analysis:\t\t[58%]\rData analysis:\t\t[66%]\rData analysis:\t\t[75%]\rData analysis:\t\t[83%]\rData analysis:\t\t[91%]\rData analysis:\t\t[100%]\r",
+"case": "sine_sweep__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/sine_sweep.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[sine_sweep.flac]\nDetected average hi-boundary frequency: 1.351061e+04 Hz\nDetected average lo-boundary frequency: 1.099378e+04 Hz\nDetected average hi-cut frequency: 1.518880e+04 Hz\nDetected average lo-cut frequency: 1.093762e+04 Hz\nMaximum probablis boundary frequency: 1.848300e+04 Hz\nCoefficient of nonlinearity of a phase: 4.387802e-02\nFirst order smothness: 5.462963e-01\nSecond order smothness: 9.907407e-01\n\n------------------------------------------------------------\nThis track looks like MPEG with probability 94%\n\n",
+"stderr": "Data analysis:\t\t[0%]\rData analysis:\t\t[1%]\rData analysis:\t\t[2%]\rData analysis:\t\t[3%]\rData analysis:\t\t[4%]\rData analysis:\t\t[5%]\rData analysis:\t\t[6%]\rData analysis:\t\t[7%]\rData analysis:\t\t[8%]\rData analysis:\t\t[9%]\rData analysis:\t\t[10%]\rData analysis:\t\t[11%]\rData analysis:\t\t[12%]\rData analysis:\t\t[13%]\rData analysis:\t\t[13%]\rData analysis:\t\t[14%]\rData analysis:\t\t[15%]\rData analysis:\t\t[16%]\rData analysis:\t\t[17%]\rData analysis:\t\t[18%]\rData analysis:\t\t[19%]\rData analysis:\t\t[20%]\rData analysis:\t\t[21%]\rData analysis:\t\t[22%]\rData analysis:\t\t[23%]\rData analysis:\t\t[24%]\rData analysis:\t\t[25%]\rData analysis:\t\t[26%]\rData analysis:\t\t[26%]\rData analysis:\t\t[27%]\rData analysis:\t\t[28%]\rData analysis:\t\t[29%]\rData analysis:\t\t[30%]\rData analysis:\t\t[31%]\rData analysis:\t\t[32%]\rData analysis:\t\t[33%]\rData analysis:\t\t[34%]\rData analysis:\t\t[35%]\rData analysis:\t\t[36%]\rData analysis:\t\t[37%]\rData analysis:\t\t[38%]\rData analysis:\t\t[39%]\rData analysis:\t\t[39%]\rData analysis:\t\t[40%]\rData analysis:\t\t[41%]\rData analysis:\t\t[42%]\rData analysis:\t\t[43%]\rData analysis:\t\t[44%]\rData analysis:\t\t[45%]\rData analysis:\t\t[46%]\rData analysis:\t\t[47%]\rData analysis:\t\t[48%]\rData analysis:\t\t[49%]\rData analysis:\t\t[50%]\rData analysis:\t\t[51%]\rData analysis:\t\t[52%]\rData analysis:\t\t[52%]\rData analysis:\t\t[53%]\rData analysis:\t\t[54%]\rData analysis:\t\t[55%]\rData analysis:\t\t[56%]\rData analysis:\t\t[57%]\rData analysis:\t\t[58%]\rData analysis:\t\t[59%]\rData analysis:\t\t[60%]\rData analysis:\t\t[61%]\rData analysis:\t\t[62%]\rData analysis:\t\t[63%]\rData analysis:\t\t[64%]\rData analysis:\t\t[65%]\rData analysis:\t\t[65%]\rData analysis:\t\t[66%]\rData analysis:\t\t[67%]\rData analysis:\t\t[68%]\rData analysis:\t\t[69%]\rData analysis:\t\t[70%]\rData analysis:\t\t[71%]\rData analysis:\t\t[72%]\rData analysis:\t\t[73%]\rData analysis:\t\t[74%]\rData analysis:\t\t[75%]\rData analysis:\t\t[76%]\rData analysis:\t\t[77%]\rData analysis:\t\t[78%]\rData analysis:\t\t[78%]\rData analysis:\t\t[79%]\rData analysis:\t\t[80%]\rData analysis:\t\t[81%]\rData analysis:\t\t[82%]\rData analysis:\t\t[83%]\rData analysis:\t\t[84%]\rData analysis:\t\t[85%]\rData analysis:\t\t[86%]\rData analysis:\t\t[87%]\rData analysis:\t\t[88%]\rData analysis:\t\t[89%]\rData analysis:\t\t[90%]\rData analysis:\t\t[91%]\rData analysis:\t\t[91%]\rData analysis:\t\t[92%]\rData analysis:\t\t[93%]\rData analysis:\t\t[94%]\rData analysis:\t\t[95%]\rData analysis:\t\t[96%]\rData analysis:\t\t[97%]\rData analysis:\t\t[98%]\rData analysis:\t\t[99%]\rData analysis:\t\t[100%]\r",
+"case": "sine_sweep__-v-m0"
+},
+{
+"args": [
+"-m40",
+"testdata/sine_sweep.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[sine_sweep.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[38%]\rData analysis:\t\t[76%]\rData analysis:\t\t[100%]\r",
+"case": "sine_sweep__-m40"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/square_clipped.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[square_clipped.flac]\nDetected average hi-boundary frequency: 0.000000e+00 Hz\nDetected average lo-boundary frequency: 0.000000e+00 Hz\nDetected average hi-cut frequency: 0.000000e+00 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.989900e+04 Hz\nCoefficient of nonlinearity of a phase: 1.000000e+01\nFirst order smothness: nan\nSecond order smothness: nan\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[8%]\rData analysis:\t\t[16%]\rData analysis:\t\t[25%]\rData analysis:\t\t[33%]\rData analysis:\t\t[41%]\rData analysis:\t\t[50%]\rData analysis:\t\t[58%]\rData analysis:\t\t[66%]\rData analysis:\t\t[75%]\rData analysis:\t\t[83%]\rData analysis:\t\t[91%]\rData analysis:\t\t[100%]\r",
+"case": "square_clipped__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/square_clipped.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[square_clipped.flac]\nDetected average hi-boundary frequency: 0.000000e+00 Hz\nDetected average lo-boundary frequency: 0.000000e+00 Hz\nDetected average hi-cut frequency: 0.000000e+00 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.989900e+04 Hz\nCoefficient of nonlinearity of a phase: 1.000000e+01\nFirst order smothness: nan\nSecond order smothness: nan\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[0%]\rData analysis:\t\t[1%]\rData analysis:\t\t[2%]\rData analysis:\t\t[3%]\rData analysis:\t\t[4%]\rData analysis:\t\t[5%]\rData analysis:\t\t[6%]\rData analysis:\t\t[7%]\rData analysis:\t\t[8%]\rData analysis:\t\t[9%]\rData analysis:\t\t[10%]\rData analysis:\t\t[11%]\rData analysis:\t\t[12%]\rData analysis:\t\t[13%]\rData analysis:\t\t[13%]\rData analysis:\t\t[14%]\rData analysis:\t\t[15%]\rData analysis:\t\t[16%]\rData analysis:\t\t[17%]\rData analysis:\t\t[18%]\rData analysis:\t\t[19%]\rData analysis:\t\t[20%]\rData analysis:\t\t[21%]\rData analysis:\t\t[22%]\rData analysis:\t\t[23%]\rData analysis:\t\t[24%]\rData analysis:\t\t[25%]\rData analysis:\t\t[26%]\rData analysis:\t\t[26%]\rData analysis:\t\t[27%]\rData analysis:\t\t[28%]\rData analysis:\t\t[29%]\rData analysis:\t\t[30%]\rData analysis:\t\t[31%]\rData analysis:\t\t[32%]\rData analysis:\t\t[33%]\rData analysis:\t\t[34%]\rData analysis:\t\t[35%]\rData analysis:\t\t[36%]\rData analysis:\t\t[37%]\rData analysis:\t\t[38%]\rData analysis:\t\t[39%]\rData analysis:\t\t[39%]\rData analysis:\t\t[40%]\rData analysis:\t\t[41%]\rData analysis:\t\t[42%]\rData analysis:\t\t[43%]\rData analysis:\t\t[44%]\rData analysis:\t\t[45%]\rData analysis:\t\t[46%]\rData analysis:\t\t[47%]\rData analysis:\t\t[48%]\rData analysis:\t\t[49%]\rData analysis:\t\t[50%]\rData analysis:\t\t[51%]\rData analysis:\t\t[52%]\rData analysis:\t\t[52%]\rData analysis:\t\t[53%]\rData analysis:\t\t[54%]\rData analysis:\t\t[55%]\rData analysis:\t\t[56%]\rData analysis:\t\t[57%]\rData analysis:\t\t[58%]\rData analysis:\t\t[59%]\rData analysis:\t\t[60%]\rData analysis:\t\t[61%]\rData analysis:\t\t[62%]\rData analysis:\t\t[63%]\rData analysis:\t\t[64%]\rData analysis:\t\t[65%]\rData analysis:\t\t[65%]\rData analysis:\t\t[66%]\rData analysis:\t\t[67%]\rData analysis:\t\t[68%]\rData analysis:\t\t[69%]\rData analysis:\t\t[70%]\rData analysis:\t\t[71%]\rData analysis:\t\t[72%]\rData analysis:\t\t[73%]\rData analysis:\t\t[74%]\rData analysis:\t\t[75%]\rData analysis:\t\t[76%]\rData analysis:\t\t[77%]\rData analysis:\t\t[78%]\rData analysis:\t\t[78%]\rData analysis:\t\t[79%]\rData analysis:\t\t[80%]\rData analysis:\t\t[81%]\rData analysis:\t\t[82%]\rData analysis:\t\t[83%]\rData analysis:\t\t[84%]\rData analysis:\t\t[85%]\rData analysis:\t\t[86%]\rData analysis:\t\t[87%]\rData analysis:\t\t[88%]\rData analysis:\t\t[89%]\rData analysis:\t\t[90%]\rData analysis:\t\t[91%]\rData analysis:\t\t[91%]\rData analysis:\t\t[92%]\rData analysis:\t\t[93%]\rData analysis:\t\t[94%]\rData analysis:\t\t[95%]\rData analysis:\t\t[96%]\rData analysis:\t\t[97%]\rData analysis:\t\t[98%]\rData analysis:\t\t[99%]\rData analysis:\t\t[100%]\r",
+"case": "square_clipped__-v-m0"
+},
+{
+"args": [
+"-m40",
+"testdata/square_clipped.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[square_clipped.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[38%]\rData analysis:\t\t[76%]\rData analysis:\t\t[100%]\r",
+"case": "square_clipped__-m40"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/warm.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[warm.flac]\nDetected average hi-boundary frequency: 2.029100e+04 Hz\nDetected average lo-boundary frequency: 1.545500e+04 Hz\nDetected average hi-cut frequency: 2.019362e+04 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.183700e+04 Hz\nCoefficient of nonlinearity of a phase: 2.503826e+00\nFirst order smothness: 5.000000e-01\nSecond order smothness: 0.000000e+00\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\r",
+"case": "warm__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/warm.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[warm.flac]\nDetected average hi-boundary frequency: 2.013262e+04 Hz\nDetected average lo-boundary frequency: 1.291623e+04 Hz\nDetected average hi-cut frequency: 2.047394e+04 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.170800e+04 Hz\nCoefficient of nonlinearity of a phase: 1.925982e+00\nFirst order smothness: 4.615385e-01\nSecond order smothness: 0.000000e+00\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[1%]\rData analysis:\t\t[3%]\rData analysis:\t\t[4%]\rData analysis:\t\t[6%]\rData analysis:\t\t[7%]\rData analysis:\t\t[9%]\rData analysis:\t\t[10%]\rData analysis:\t\t[12%]\rData analysis:\t\t[13%]\rData analysis:\t\t[15%]\rData analysis:\t\t[17%]\rData analysis:\t\t[18%]\rData analysis:\t\t[20%]\rData analysis:\t\t[21%]\rData analysis:\t\t[23%]\rData analysis:\t\t[24%]\rData analysis:\t\t[26%]\rData analysis:\t\t[27%]\rData analysis:\t\t[29%]\rData analysis:\t\t[30%]\rData analysis:\t\t[32%]\rData analysis:\t\t[34%]\rData analysis:\t\t[35%]\rData analysis:\t\t[37%]\rData analysis:\t\t[38%]\rData analysis:\t\t[40%]\rData analysis:\t\t[41%]\rData analysis:\t\t[43%]\rData analysis:\t\t[44%]\rData analysis:\t\t[46%]\rData analysis:\t\t[47%]\rData analysis:\t\t[49%]\rData analysis:\t\t[51%]\rData analysis:\t\t[52%]\rData analysis:\t\t[54%]\rData analysis:\t\t[55%]\rData analysis:\t\t[57%]\rData analysis:\t\t[58%]\rData analysis:\t\t[60%]\rData analysis:\t\t[61%]\rData analysis:\t\t[63%]\rData analysis:\t\t[65%]\rData analysis:\t\t[66%]\rData analysis:\t\t[68%]\rData analysis:\t\t[69%]\rData analysis:\t\t[71%]\rData analysis:\t\t[72%]\rData analysis:\t\t[74%]\rData analysis:\t\t[75%]\rData analysis:\t\t[77%]\rData analysis:\t\t[78%]\rData analysis:\t\t[80%]\rData analysis:\t\t[82%]\rData analysis:\t\t[83%]\rData analysis:\t\t[85%]\rData analysis:\t\t[86%]\rData analysis:\t\t[88%]\rData analysis:\t\t[89%]\rData analysis:\t\t[91%]\rData analysis:\t\t[92%]\rData analysis:\t\t[94%]\rData analysis:\t\t[95%]\rData analysis:\t\t[97%]\rData analysis:\t\t[99%]\rData analysis:\t\t[100%]\r",
+"case": "warm__-v-m0"
+},
+{
+"args": [
+"-m40",
+"testdata/warm.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[warm.flac]\n\n------------------------------------------------------------\nCould not qualify the source of this track.\n\n",
+"stderr": "Data analysis:\t\t[63%]\rData analysis:\t\t[100%]\r",
+"case": "warm__-m40"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/warm_aac_96.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[warm_aac_96.flac]\nDetected average hi-boundary frequency: 1.763525e+04 Hz\nDetected average lo-boundary frequency: 1.578600e+04 Hz\nDetected average hi-cut frequency: 1.889688e+04 Hz\nDetected average lo-cut frequency: 1.595817e+04 Hz\nMaximum probablis boundary frequency: 1.584000e+04 Hz\nCoefficient of nonlinearity of a phase: 1.402252e-01\nFirst order smothness: 7.500000e-01\nSecond order smothness: 7.500000e-01\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\r",
+"case": "warm_aac_96__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/warm_aac_96.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[warm_aac_96.flac]\nDetected average hi-boundary frequency: 1.790535e+04 Hz\nDetected average lo-boundary frequency: 1.592169e+04 Hz\nDetected average hi-cut frequency: 1.829412e+04 Hz\nDetected average lo-cut frequency: 1.594424e+04 Hz\nMaximum probablis boundary frequency: 1.585100e+04 Hz\nCoefficient of nonlinearity of a phase: 1.518624e-02\nFirst order smothness: 8.923077e-01\nSecond order smothness: 9.076923e-01\n\n------------------------------------------------------------\nThis track looks like MPEG with probability 94%\n\n",
+"stderr": "Data analysis:\t\t[1%]\rData analysis:\t\t[3%]\rData analysis:\t\t[4%]\rData analysis:\t\t[6%]\rData analysis:\t\t[7%]\rData analysis:\t\t[9%]\rData analysis:\t\t[10%]\rData analysis:\t\t[12%]\rData analysis:\t\t[13%]\rData analysis:\t\t[15%]\rData analysis:\t\t[17%]\rData analysis:\t\t[18%]\rData analysis:\t\t[20%]\rData analysis:\t\t[21%]\rData analysis:\t\t[23%]\rData analysis:\t\t[24%]\rData analysis:\t\t[26%]\rData analysis:\t\t[27%]\rData analysis:\t\t[29%]\rData analysis:\t\t[30%]\rData analysis:\t\t[32%]\rData analysis:\t\t[34%]\rData analysis:\t\t[35%]\rData analysis:\t\t[37%]\rData analysis:\t\t[38%]\rData analysis:\t\t[40%]\rData analysis:\t\t[41%]\rData analysis:\t\t[43%]\rData analysis:\t\t[44%]\rData analysis:\t\t[46%]\rData analysis:\t\t[47%]\rData analysis:\t\t[49%]\rData analysis:\t\t[51%]\rData analysis:\t\t[52%]\rData analysis:\t\t[54%]\rData analysis:\t\t[55%]\rData analysis:\t\t[57%]\rData analysis:\t\t[58%]\rData analysis:\t\t[60%]\rData analysis:\t\t[61%]\rData analysis:\t\t[63%]\rData analysis:\t\t[65%]\rData analysis:\t\t[66%]\rData analysis:\t\t[68%]\rData analysis:\t\t[69%]\rData analysis:\t\t[71%]\rData analysis:\t\t[72%]\rData analysis:\t\t[74%]\rData analysis:\t\t[75%]\rData analysis:\t\t[77%]\rData analysis:\t\t[78%]\rData analysis:\t\t[80%]\rData analysis:\t\t[82%]\rData analysis:\t\t[83%]\rData analysis:\t\t[85%]\rData analysis:\t\t[86%]\rData analysis:\t\t[88%]\rData analysis:\t\t[89%]\rData analysis:\t\t[91%]\rData analysis:\t\t[92%]\rData analysis:\t\t[94%]\rData analysis:\t\t[95%]\rData analysis:\t\t[97%]\rData analysis:\t\t[99%]\rData analysis:\t\t[100%]\r",
+"case": "warm_aac_96__-v-m0"
+},
+{
+"args": [
+"-m40",
+"testdata/warm_aac_96.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[warm_aac_96.flac]\n\n------------------------------------------------------------\nCould not qualify the source of this track.\n\n",
+"stderr": "Data analysis:\t\t[63%]\rData analysis:\t\t[100%]\r",
+"case": "warm_aac_96__-m40"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/warm_mp3_128.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[warm_mp3_128.flac]\nDetected average hi-boundary frequency: 1.825012e+04 Hz\nDetected average lo-boundary frequency: 1.579862e+04 Hz\nDetected average hi-cut frequency: 1.873488e+04 Hz\nDetected average lo-cut frequency: 1.704833e+04 Hz\nMaximum probablis boundary frequency: 1.754100e+04 Hz\nCoefficient of nonlinearity of a phase: 1.031400e-01\nFirst order smothness: 1.000000e+00\nSecond order smothness: 7.500000e-01\n\n------------------------------------------------------------\nCould not qualify the source of this track.\n\n",
+"stderr": "Data analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\r",
+"case": "warm_mp3_128__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/warm_mp3_128.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[warm_mp3_128.flac]\nDetected average hi-boundary frequency: 1.853966e+04 Hz\nDetected average lo-boundary frequency: 1.643262e+04 Hz\nDetected average hi-cut frequency: 1.866071e+04 Hz\nDetected average lo-cut frequency: 1.713652e+04 Hz\nMaximum probablis boundary frequency: 1.731000e+04 Hz\nCoefficient of nonlinearity of a phase: 4.305051e-02\nFirst order smothness: 9.230769e-01\nSecond order smothness: 7.692308e-01\n\n------------------------------------------------------------\nThis track looks like MPEG with probability 94%\n\n",
+"stderr": "Data analysis:\t\t[1%]\rData analysis:\t\t[3%]\rData analysis:\t\t[4%]\rData analysis:\t\t[6%]\rData analysis:\t\t[7%]\rData analysis:\t\t[9%]\rData analysis:\t\t[10%]\rData analysis:\t\t[12%]\rData analysis:\t\t[13%]\rData analysis:\t\t[15%]\rData analysis:\t\t[17%]\rData analysis:\t\t[18%]\rData analysis:\t\t[20%]\rData analysis:\t\t[21%]\rData analysis:\t\t[23%]\rData analysis:\t\t[24%]\rData analysis:\t\t[26%]\rData analysis:\t\t[27%]\rData analysis:\t\t[29%]\rData analysis:\t\t[30%]\rData analysis:\t\t[32%]\rData analysis:\t\t[34%]\rData analysis:\t\t[35%]\rData analysis:\t\t[37%]\rData analysis:\t\t[38%]\rData analysis:\t\t[40%]\rData analysis:\t\t[41%]\rData analysis:\t\t[43%]\rData analysis:\t\t[44%]\rData analysis:\t\t[46%]\rData analysis:\t\t[47%]\rData analysis:\t\t[49%]\rData analysis:\t\t[51%]\rData analysis:\t\t[52%]\rData analysis:\t\t[54%]\rData analysis:\t\t[55%]\rData analysis:\t\t[57%]\rData analysis:\t\t[58%]\rData analysis:\t\t[60%]\rData analysis:\t\t[61%]\rData analysis:\t\t[63%]\rData analysis:\t\t[65%]\rData analysis:\t\t[66%]\rData analysis:\t\t[68%]\rData analysis:\t\t[69%]\rData analysis:\t\t[71%]\rData analysis:\t\t[72%]\rData analysis:\t\t[74%]\rData analysis:\t\t[75%]\rData analysis:\t\t[77%]\rData analysis:\t\t[78%]\rData analysis:\t\t[80%]\rData analysis:\t\t[82%]\rData analysis:\t\t[83%]\rData analysis:\t\t[85%]\rData analysis:\t\t[86%]\rData analysis:\t\t[88%]\rData analysis:\t\t[89%]\rData analysis:\t\t[91%]\rData analysis:\t\t[92%]\rData analysis:\t\t[94%]\rData analysis:\t\t[95%]\rData analysis:\t\t[97%]\rData analysis:\t\t[99%]\rData analysis:\t\t[100%]\r",
+"case": "warm_mp3_128__-v-m0"
+},
+{
+"args": [
+"-m40",
+"testdata/warm_mp3_128.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[warm_mp3_128.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[63%]\rData analysis:\t\t[100%]\r",
+"case": "warm_mp3_128__-m40"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/warm_mp3_64.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[warm_mp3_64.flac]\nDetected average hi-boundary frequency: 1.983762e+04 Hz\nDetected average lo-boundary frequency: 1.444600e+04 Hz\nDetected average hi-cut frequency: 1.847512e+04 Hz\nDetected average lo-cut frequency: 1.156825e+04 Hz\nMaximum probablis boundary frequency: 2.127200e+04 Hz\nCoefficient of nonlinearity of a phase: 2.179474e-01\nFirst order smothness: 8.750000e-01\nSecond order smothness: 5.000000e-01\n\n------------------------------------------------------------\nThis track looks like MPEG with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\r",
+"case": "warm_mp3_64__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/warm_mp3_64.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[warm_mp3_64.flac]\nDetected average hi-boundary frequency: 1.857494e+04 Hz\nDetected average lo-boundary frequency: 1.277215e+04 Hz\nDetected average hi-cut frequency: 1.813318e+04 Hz\nDetected average lo-cut frequency: 1.158883e+04 Hz\nMaximum probablis boundary frequency: 1.195400e+04 Hz\nCoefficient of nonlinearity of a phase: 9.629754e-02\nFirst order smothness: 9.076923e-01\nSecond order smothness: 6.307692e-01\n\n------------------------------------------------------------\nThis track looks like MPEG with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[1%]\rData analysis:\t\t[3%]\rData analysis:\t\t[4%]\rData analysis:\t\t[6%]\rData analysis:\t\t[7%]\rData analysis:\t\t[9%]\rData analysis:\t\t[10%]\rData analysis:\t\t[12%]\rData analysis:\t\t[13%]\rData analysis:\t\t[15%]\rData analysis:\t\t[17%]\rData analysis:\t\t[18%]\rData analysis:\t\t[20%]\rData analysis:\t\t[21%]\rData analysis:\t\t[23%]\rData analysis:\t\t[24%]\rData analysis:\t\t[26%]\rData analysis:\t\t[27%]\rData analysis:\t\t[29%]\rData analysis:\t\t[30%]\rData analysis:\t\t[32%]\rData analysis:\t\t[34%]\rData analysis:\t\t[35%]\rData analysis:\t\t[37%]\rData analysis:\t\t[38%]\rData analysis:\t\t[40%]\rData analysis:\t\t[41%]\rData analysis:\t\t[43%]\rData analysis:\t\t[44%]\rData analysis:\t\t[46%]\rData analysis:\t\t[47%]\rData analysis:\t\t[49%]\rData analysis:\t\t[51%]\rData analysis:\t\t[52%]\rData analysis:\t\t[54%]\rData analysis:\t\t[55%]\rData analysis:\t\t[57%]\rData analysis:\t\t[58%]\rData analysis:\t\t[60%]\rData analysis:\t\t[61%]\rData analysis:\t\t[63%]\rData analysis:\t\t[65%]\rData analysis:\t\t[66%]\rData analysis:\t\t[68%]\rData analysis:\t\t[69%]\rData analysis:\t\t[71%]\rData analysis:\t\t[72%]\rData analysis:\t\t[74%]\rData analysis:\t\t[75%]\rData analysis:\t\t[77%]\rData analysis:\t\t[78%]\rData analysis:\t\t[80%]\rData analysis:\t\t[82%]\rData analysis:\t\t[83%]\rData analysis:\t\t[85%]\rData analysis:\t\t[86%]\rData analysis:\t\t[88%]\rData analysis:\t\t[89%]\rData analysis:\t\t[91%]\rData analysis:\t\t[92%]\rData analysis:\t\t[94%]\rData analysis:\t\t[95%]\rData analysis:\t\t[97%]\rData analysis:\t\t[99%]\rData analysis:\t\t[100%]\r",
+"case": "warm_mp3_64__-v-m0"
+},
+{
+"args": [
+"-m40",
+"testdata/warm_mp3_64.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[warm_mp3_64.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[63%]\rData analysis:\t\t[100%]\r",
+"case": "warm_mp3_64__-m40"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/warm_opus_64.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[warm_opus_64.flac]\nDetected average hi-boundary frequency: 2.099238e+04 Hz\nDetected average lo-boundary frequency: 2.085025e+04 Hz\nDetected average hi-cut frequency: 2.128312e+04 Hz\nDetected average lo-cut frequency: 2.072640e+04 Hz\nMaximum probablis boundary frequency: 2.104100e+04 Hz\nCoefficient of nonlinearity of a phase: 6.088258e-01\nFirst order smothness: 5.000000e-01\nSecond order smothness: 6.250000e-01\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\r",
+"case": "warm_opus_64__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/warm_opus_64.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[warm_opus_64.flac]\nDetected average hi-boundary frequency: 2.106651e+04 Hz\nDetected average lo-boundary frequency: 1.909865e+04 Hz\nDetected average hi-cut frequency: 2.134798e+04 Hz\nDetected average lo-cut frequency: 2.079009e+04 Hz\nMaximum probablis boundary frequency: 2.104100e+04 Hz\nCoefficient of nonlinearity of a phase: 6.088258e-01\nFirst order smothness: 6.615385e-01\nSecond order smothness: 6.615385e-01\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[1%]\rData analysis:\t\t[3%]\rData analysis:\t\t[4%]\rData analysis:\t\t[6%]\rData analysis:\t\t[7%]\rData analysis:\t\t[9%]\rData analysis:\t\t[10%]\rData analysis:\t\t[12%]\rData analysis:\t\t[13%]\rData analysis:\t\t[15%]\rData analysis:\t\t[17%]\rData analysis:\t\t[18%]\rData analysis:\t\t[20%]\rData analysis:\t\t[21%]\rData analysis:\t\t[23%]\rData analysis:\t\t[24%]\rData analysis:\t\t[26%]\rData analysis:\t\t[27%]\rData analysis:\t\t[29%]\rData analysis:\t\t[30%]\rData analysis:\t\t[32%]\rData analysis:\t\t[34%]\rData analysis:\t\t[35%]\rData analysis:\t\t[37%]\rData analysis:\t\t[38%]\rData analysis:\t\t[40%]\rData analysis:\t\t[41%]\rData analysis:\t\t[43%]\rData analysis:\t\t[44%]\rData analysis:\t\t[46%]\rData analysis:\t\t[47%]\rData analysis:\t\t[49%]\rData analysis:\t\t[51%]\rData analysis:\t\t[52%]\rData analysis:\t\t[54%]\rData analysis:\t\t[55%]\rData analysis:\t\t[57%]\rData analysis:\t\t[58%]\rData analysis:\t\t[60%]\rData analysis:\t\t[61%]\rData analysis:\t\t[63%]\rData analysis:\t\t[65%]\rData analysis:\t\t[66%]\rData analysis:\t\t[68%]\rData analysis:\t\t[69%]\rData analysis:\t\t[71%]\rData analysis:\t\t[72%]\rData analysis:\t\t[74%]\rData analysis:\t\t[75%]\rData analysis:\t\t[77%]\rData analysis:\t\t[78%]\rData analysis:\t\t[80%]\rData analysis:\t\t[82%]\rData analysis:\t\t[83%]\rData analysis:\t\t[85%]\rData analysis:\t\t[86%]\rData analysis:\t\t[88%]\rData analysis:\t\t[89%]\rData analysis:\t\t[91%]\rData analysis:\t\t[92%]\rData analysis:\t\t[94%]\rData analysis:\t\t[95%]\rData analysis:\t\t[97%]\rData analysis:\t\t[99%]\rData analysis:\t\t[100%]\r",
+"case": "warm_opus_64__-v-m0"
+},
+{
+"args": [
+"-m40",
+"testdata/warm_opus_64.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[warm_opus_64.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[63%]\rData analysis:\t\t[100%]\r",
+"case": "warm_opus_64__-m40"
+},
+{
+"args": [
+"-d",
+"-m8",
+"testdata/bright.flac",
+"testdata/bright_aac_96.flac",
+"testdata/bright_mp3_128.flac",
+"testdata/bright_mp3_64.flac",
+"testdata/bright_opus_64.flac",
+"testdata/busy.flac",
+"testdata/busy_aac_96.flac",
+"testdata/busy_mp3_128.flac",
+"testdata/busy_mp3_64.flac",
+"testdata/busy_opus_64.flac",
+"testdata/mono16.flac",
+"testdata/rate48k.flac",
+"testdata/silence.flac",
+"testdata/sine1k.flac",
+"testdata/sine_sweep.flac",
+"testdata/square_clipped.flac",
+"testdata/warm.flac",
+"testdata/warm_aac_96.flac",
+"testdata/warm_mp3_128.flac",
+"testdata/warm_mp3_64.flac",
+"testdata/warm_opus_64.flac"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[bright.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n------------------------------------------------------------\nProcessing file:\t[bright_aac_96.flac]\n\n------------------------------------------------------------\nCould not qualify the source of this track.\n\n------------------------------------------------------------\nProcessing file:\t[bright_mp3_128.flac]\n\n------------------------------------------------------------\nCould not qualify the source of this track.\n\n------------------------------------------------------------\nProcessing file:\t[bright_mp3_64.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n------------------------------------------------------------\nProcessing file:\t[bright_opus_64.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n------------------------------------------------------------\nProcessing file:\t[busy.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n------------------------------------------------------------\nProcessing file:\t[busy_aac_96.flac]\n\n------------------------------------------------------------\nCould not qualify the source of this track.\n\n------------------------------------------------------------\nProcessing file:\t[busy_mp3_128.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n------------------------------------------------------------\nProcessing file:\t[busy_mp3_64.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n------------------------------------------------------------\nProcessing file:\t[busy_opus_64.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 43%\n\n------------------------------------------------------------\nProcessing file:\t[mono16.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n------------------------------------------------------------\nProcessing file:\t[rate48k.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n------------------------------------------------------------\nProcessing file:\t[silence.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n------------------------------------------------------------\nProcessing file:\t[sine1k.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n------------------------------------------------------------\nProcessing file:\t[sine_sweep.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n------------------------------------------------------------\nProcessing file:\t[square_clipped.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n------------------------------------------------------------\nProcessing file:\t[warm.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n------------------------------------------------------------\nProcessing file:\t[warm_aac_96.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n------------------------------------------------------------\nProcessing file:\t[warm_mp3_128.flac]\n\n------------------------------------------------------------\nCould not qualify the source of this track.\n\n------------------------------------------------------------\nProcessing file:\t[warm_mp3_64.flac]\n\n------------------------------------------------------------\nThis track looks like MPEG with probability 100%\n\n------------------------------------------------------------\nProcessing file:\t[warm_opus_64.flac]\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n------------------------------------------------------------\nFinal Conclusion:\n------------------------------------------------------------\nCould not qualify the source of these tracks.\n\n",
+"stderr": "Data analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\rData analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\rData analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\rData analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\rData analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\rData analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\rData analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\rData analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\rData analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\rData analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\rData analysis:\t\t[9%]\rData analysis:\t\t[18%]\rData analysis:\t\t[27%]\rData analysis:\t\t[37%]\rData analysis:\t\t[46%]\rData analysis:\t\t[55%]\rData analysis:\t\t[65%]\rData analysis:\t\t[74%]\rData analysis:\t\t[83%]\rData analysis:\t\t[92%]\rData analysis:\t\t[100%]\rData analysis:\t\t[15%]\rData analysis:\t\t[30%]\rData analysis:\t\t[46%]\rData analysis:\t\t[61%]\rData analysis:\t\t[76%]\rData analysis:\t\t[92%]\rData analysis:\t\t[100%]\rData analysis:\t\t[8%]\rData analysis:\t\t[16%]\rData analysis:\t\t[25%]\rData analysis:\t\t[33%]\rData analysis:\t\t[41%]\rData analysis:\t\t[50%]\rData analysis:\t\t[58%]\rData analysis:\t\t[66%]\rData analysis:\t\t[75%]\rData analysis:\t\t[83%]\rData analysis:\t\t[91%]\rData analysis:\t\t[100%]\rData analysis:\t\t[8%]\rData analysis:\t\t[16%]\rData analysis:\t\t[25%]\rData analysis:\t\t[33%]\rData analysis:\t\t[41%]\rData analysis:\t\t[50%]\rData analysis:\t\t[58%]\rData analysis:\t\t[66%]\rData analysis:\t\t[75%]\rData analysis:\t\t[83%]\rData analysis:\t\t[91%]\rData analysis:\t\t[100%]\rData analysis:\t\t[8%]\rData analysis:\t\t[16%]\rData analysis:\t\t[25%]\rData analysis:\t\t[33%]\rData analysis:\t\t[41%]\rData analysis:\t\t[50%]\rData analysis:\t\t[58%]\rData analysis:\t\t[66%]\rData analysis:\t\t[75%]\rData analysis:\t\t[83%]\rData analysis:\t\t[91%]\rData analysis:\t\t[100%]\rData analysis:\t\t[8%]\rData analysis:\t\t[16%]\rData analysis:\t\t[25%]\rData analysis:\t\t[33%]\rData analysis:\t\t[41%]\rData analysis:\t\t[50%]\rData analysis:\t\t[58%]\rData analysis:\t\t[66%]\rData analysis:\t\t[75%]\rData analysis:\t\t[83%]\rData analysis:\t\t[91%]\rData analysis:\t\t[100%]\rData analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\rData analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\rData analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\rData analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\rData analysis:\t\t[13%]\rData analysis:\t\t[27%]\rData analysis:\t\t[41%]\rData analysis:\t\t[55%]\rData analysis:\t\t[69%]\rData analysis:\t\t[83%]\rData analysis:\t\t[97%]\rData analysis:\t\t[100%]\r",
+"case": "set__all__-d-m8"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/exact_8192x2.wav"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[exact_8192x2.wav]\nDetected average hi-boundary frequency: 1.979900e+04 Hz\nDetected average lo-boundary frequency: 8.349000e+03 Hz\nDetected average hi-cut frequency: 1.954600e+04 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 1.989900e+04 Hz\nCoefficient of nonlinearity of a phase: 2.613089e+00\nFirst order smothness: 1.000000e+00\nSecond order smothness: 0.000000e+00\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[100%]\r",
+"case": "exact_8192x2__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/exact_8192x2.wav"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[exact_8192x2.wav]\nDetected average hi-boundary frequency: 2.077900e+04 Hz\nDetected average lo-boundary frequency: 8.349000e+03 Hz\nDetected average hi-cut frequency: 2.059300e+04 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.185900e+04 Hz\nCoefficient of nonlinearity of a phase: 2.546607e+00\nFirst order smothness: 5.000000e-01\nSecond order smothness: 0.000000e+00\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[50%]\rData analysis:\t\t[100%]\r",
+"case": "exact_8192x2__-v-m0"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/tiny_4000.wav"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[tiny_4000.wav]\nDetected average hi-boundary frequency: 2.118300e+04 Hz\nDetected average lo-boundary frequency: 9.733000e+03 Hz\nDetected average hi-cut frequency: 2.137700e+04 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.128300e+04 Hz\nCoefficient of nonlinearity of a phase: 2.963465e+00\nFirst order smothness: 1.000000e+00\nSecond order smothness: 0.000000e+00\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[100%]\r",
+"case": "tiny_4000__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/tiny_4000.wav"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[tiny_4000.wav]\nDetected average hi-boundary frequency: 2.118300e+04 Hz\nDetected average lo-boundary frequency: 9.733000e+03 Hz\nDetected average hi-cut frequency: 2.137700e+04 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.128300e+04 Hz\nCoefficient of nonlinearity of a phase: 2.963465e+00\nFirst order smothness: 1.000000e+00\nSecond order smothness: 0.000000e+00\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[100%]\r",
+"case": "tiny_4000__-v-m0"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/truncated.wav"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[truncated.wav]\nDetected average hi-boundary frequency: 2.076250e+04 Hz\nDetected average lo-boundary frequency: 1.258550e+04 Hz\nDetected average hi-cut frequency: 1.926650e+04 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.202000e+04 Hz\nCoefficient of nonlinearity of a phase: 2.503459e+00\nFirst order smothness: 1.000000e+00\nSecond order smothness: 0.000000e+00\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[27%]\rData analysis:\t\t[55%]\r",
+"case": "truncated__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/truncated.wav"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[truncated.wav]\nDetected average hi-boundary frequency: 2.074908e+04 Hz\nDetected average lo-boundary frequency: 1.099267e+04 Hz\nDetected average hi-cut frequency: 2.015169e+04 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.195000e+04 Hz\nCoefficient of nonlinearity of a phase: 2.474066e+00\nFirst order smothness: 6.923077e-01\nSecond order smothness: 0.000000e+00\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[3%]\rData analysis:\t\t[6%]\rData analysis:\t\t[9%]\rData analysis:\t\t[12%]\rData analysis:\t\t[15%]\rData analysis:\t\t[18%]\rData analysis:\t\t[21%]\rData analysis:\t\t[24%]\rData analysis:\t\t[27%]\rData analysis:\t\t[30%]\rData analysis:\t\t[34%]\rData analysis:\t\t[37%]\rData analysis:\t\t[37%]\r",
+"case": "truncated__-v-m0"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/fmt18.wav"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[fmt18.wav]\nDetected average hi-boundary frequency: 2.039950e+04 Hz\nDetected average lo-boundary frequency: 0.000000e+00 Hz\nDetected average hi-cut frequency: 2.040350e+04 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.209000e+04 Hz\nCoefficient of nonlinearity of a phase: 2.567644e+00\nFirst order smothness: 0.000000e+00\nSecond order smothness: 0.000000e+00\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[27%]\rData analysis:\t\t[55%]\rData analysis:\t\t[83%]\rData analysis:\t\t[100%]\r",
+"case": "fmt18__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/fmt18.wav"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[fmt18.wav]\nDetected average hi-boundary frequency: 1.975903e+04 Hz\nDetected average lo-boundary frequency: 1.413538e+04 Hz\nDetected average hi-cut frequency: 2.032976e+04 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.168100e+04 Hz\nCoefficient of nonlinearity of a phase: 2.446044e+00\nFirst order smothness: 2.424242e-01\nSecond order smothness: 0.000000e+00\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[3%]\rData analysis:\t\t[6%]\rData analysis:\t\t[9%]\rData analysis:\t\t[12%]\rData analysis:\t\t[15%]\rData analysis:\t\t[18%]\rData analysis:\t\t[21%]\rData analysis:\t\t[24%]\rData analysis:\t\t[27%]\rData analysis:\t\t[30%]\rData analysis:\t\t[34%]\rData analysis:\t\t[37%]\rData analysis:\t\t[40%]\rData analysis:\t\t[43%]\rData analysis:\t\t[46%]\rData analysis:\t\t[49%]\rData analysis:\t\t[52%]\rData analysis:\t\t[55%]\rData analysis:\t\t[58%]\rData analysis:\t\t[61%]\rData analysis:\t\t[65%]\rData analysis:\t\t[68%]\rData analysis:\t\t[71%]\rData analysis:\t\t[74%]\rData analysis:\t\t[77%]\rData analysis:\t\t[80%]\rData analysis:\t\t[83%]\rData analysis:\t\t[86%]\rData analysis:\t\t[89%]\rData analysis:\t\t[92%]\rData analysis:\t\t[95%]\rData analysis:\t\t[99%]\rData analysis:\t\t[100%]\r",
+"case": "fmt18__-v-m0"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/odd_chunk.wav"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[odd_chunk.wav]\nDetected average hi-boundary frequency: 2.137000e+04 Hz\nDetected average lo-boundary frequency: 1.350100e+04 Hz\nDetected average hi-cut frequency: 2.077350e+04 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.179400e+04 Hz\nCoefficient of nonlinearity of a phase: 2.538763e+00\nFirst order smothness: 2.500000e-01\nSecond order smothness: 0.000000e+00\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[27%]\rData analysis:\t\t[55%]\rData analysis:\t\t[83%]\rData analysis:\t\t[100%]\r",
+"case": "odd_chunk__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/odd_chunk.wav"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[odd_chunk.wav]\nDetected average hi-boundary frequency: 2.014515e+04 Hz\nDetected average lo-boundary frequency: 1.397192e+04 Hz\nDetected average hi-cut frequency: 2.066806e+04 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.179400e+04 Hz\nCoefficient of nonlinearity of a phase: 2.446089e+00\nFirst order smothness: 3.636364e-01\nSecond order smothness: 0.000000e+00\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[3%]\rData analysis:\t\t[6%]\rData analysis:\t\t[9%]\rData analysis:\t\t[12%]\rData analysis:\t\t[15%]\rData analysis:\t\t[18%]\rData analysis:\t\t[21%]\rData analysis:\t\t[24%]\rData analysis:\t\t[27%]\rData analysis:\t\t[30%]\rData analysis:\t\t[34%]\rData analysis:\t\t[37%]\rData analysis:\t\t[40%]\rData analysis:\t\t[43%]\rData analysis:\t\t[46%]\rData analysis:\t\t[49%]\rData analysis:\t\t[52%]\rData analysis:\t\t[55%]\rData analysis:\t\t[58%]\rData analysis:\t\t[61%]\rData analysis:\t\t[65%]\rData analysis:\t\t[68%]\rData analysis:\t\t[71%]\rData analysis:\t\t[74%]\rData analysis:\t\t[77%]\rData analysis:\t\t[80%]\rData analysis:\t\t[83%]\rData analysis:\t\t[86%]\rData analysis:\t\t[89%]\rData analysis:\t\t[92%]\rData analysis:\t\t[95%]\rData analysis:\t\t[99%]\rData analysis:\t\t[100%]\r",
+"case": "odd_chunk__-v-m0"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/list_chunk.wav"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[list_chunk.wav]\nDetected average hi-boundary frequency: 2.124725e+04 Hz\nDetected average lo-boundary frequency: 0.000000e+00 Hz\nDetected average hi-cut frequency: 1.813725e+04 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.209000e+04 Hz\nCoefficient of nonlinearity of a phase: 2.483103e+00\nFirst order smothness: 0.000000e+00\nSecond order smothness: 0.000000e+00\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 86%\n\n",
+"stderr": "Data analysis:\t\t[27%]\rData analysis:\t\t[55%]\rData analysis:\t\t[83%]\rData analysis:\t\t[100%]\r",
+"case": "list_chunk__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/list_chunk.wav"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[list_chunk.wav]\nDetected average hi-boundary frequency: 2.011573e+04 Hz\nDetected average lo-boundary frequency: 9.704545e+03 Hz\nDetected average hi-cut frequency: 1.981055e+04 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.090600e+04 Hz\nCoefficient of nonlinearity of a phase: 2.408237e+00\nFirst order smothness: 3.333333e-01\nSecond order smothness: 0.000000e+00\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+"stderr": "Data analysis:\t\t[3%]\rData analysis:\t\t[6%]\rData analysis:\t\t[9%]\rData analysis:\t\t[12%]\rData analysis:\t\t[15%]\rData analysis:\t\t[18%]\rData analysis:\t\t[21%]\rData analysis:\t\t[24%]\rData analysis:\t\t[27%]\rData analysis:\t\t[30%]\rData analysis:\t\t[34%]\rData analysis:\t\t[37%]\rData analysis:\t\t[40%]\rData analysis:\t\t[43%]\rData analysis:\t\t[46%]\rData analysis:\t\t[49%]\rData analysis:\t\t[52%]\rData analysis:\t\t[55%]\rData analysis:\t\t[58%]\rData analysis:\t\t[61%]\rData analysis:\t\t[65%]\rData analysis:\t\t[68%]\rData analysis:\t\t[71%]\rData analysis:\t\t[74%]\rData analysis:\t\t[77%]\rData analysis:\t\t[80%]\rData analysis:\t\t[83%]\rData analysis:\t\t[86%]\rData analysis:\t\t[89%]\rData analysis:\t\t[92%]\rData analysis:\t\t[95%]\rData analysis:\t\t[99%]\rData analysis:\t\t[100%]\r",
+"case": "list_chunk__-v-m0"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/bits8.wav"
+],
+"rc": 1,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\nerror: file format is not supported\n",
+"stderr": "",
+"case": "bits8__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/bits8.wav"
+],
+"rc": 1,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\nerror: file format is not supported\n",
+"stderr": "",
+"case": "bits8__-v-m0"
+},
+{
+"args": [
+"-v",
+"-m8",
+"testdata/bits24.wav"
+],
+"rc": 1,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\nerror: file format is not supported\n",
+"stderr": "",
+"case": "bits24__-v-m8"
+},
+{
+"args": [
+"-v",
+"-m0",
+"testdata/bits24.wav"
+],
+"rc": 1,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\nerror: file format is not supported\n",
+"stderr": "",
+"case": "bits24__-v-m0"
+},
+{
+"args": [
+"-h"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nUsage:\tauCDtect [commands/options] (track.wav|*.wav)\n------------------------------------------------------------\ncommands:\n------------------------------------------------------------\n\t--\tread data from stdin\n\t-d\tsummary conclusion for set of tracks\n\t-v\tverbose mode\n\t-h\tthis help\n------------------------------------------------------------\noptions:\n------------------------------------------------------------\n\t-mS\tdetect mode S=[0..40], default 8\n\t\t0 - slow and most accurate\n\t\t40 - fast, but less accurate\n------------------------------------------------------------\nFor more information please visit: http://www.true-audio.com\n\n",
+"stderr": "",
+"case": "cli__help"
+},
+{
+"args": [],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nUsage:\tauCDtect [commands/options] (track.wav|*.wav)\n------------------------------------------------------------\ncommands:\n------------------------------------------------------------\n\t--\tread data from stdin\n\t-d\tsummary conclusion for set of tracks\n\t-v\tverbose mode\n\t-h\tthis help\n------------------------------------------------------------\noptions:\n------------------------------------------------------------\n\t-mS\tdetect mode S=[0..40], default 8\n\t\t0 - slow and most accurate\n\t\t40 - fast, but less accurate\n------------------------------------------------------------\nFor more information please visit: http://www.true-audio.com\n\n",
+"stderr": "",
+"case": "cli__noargs"
+},
+{
+"args": [
+"-m41",
+"x.wav"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nUsage:\tauCDtect [commands/options] (track.wav|*.wav)\n------------------------------------------------------------\ncommands:\n------------------------------------------------------------\n\t--\tread data from stdin\n\t-d\tsummary conclusion for set of tracks\n\t-v\tverbose mode\n\t-h\tthis help\n------------------------------------------------------------\noptions:\n------------------------------------------------------------\n\t-mS\tdetect mode S=[0..40], default 8\n\t\t0 - slow and most accurate\n\t\t40 - fast, but less accurate\n------------------------------------------------------------\nFor more information please visit: http://www.true-audio.com\n\n",
+"stderr": "",
+"case": "cli__badmode"
+},
+{
+"args": [
+"testdata/missing.wav"
+],
+"rc": 1,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\nerror: can't open file 'missing.wav'\n",
+"stderr": "",
+"case": "cli__missing"
+},
+{
+"args": [
+"-x"
+],
+"rc": 0,
+"stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nUsage:\tauCDtect [commands/options] (track.wav|*.wav)\n------------------------------------------------------------\ncommands:\n------------------------------------------------------------\n\t--\tread data from stdin\n\t-d\tsummary conclusion for set of tracks\n\t-v\tverbose mode\n\t-h\tthis help\n------------------------------------------------------------\noptions:\n------------------------------------------------------------\n\t-mS\tdetect mode S=[0..40], default 8\n\t\t0 - slow and most accurate\n\t\t40 - fast, but less accurate\n------------------------------------------------------------\nFor more information please visit: http://www.true-audio.com\n\n",
+"stderr": "",
+"case": "cli__unknownflag"
+}
+]

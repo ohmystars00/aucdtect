@@ -1,0 +1,13 @@
+{
+ "case": "file__rate48k__v-m8",
+ "args": [
+  "-v",
+  "-m8",
+  "corpus/synth/rate48k.wav"
+ ],
+ "stdin": null,
+ "rc": -6,
+ "timeout": false,
+ "stdout": "",
+ "stderr": "Data analysis:\t\t[15%]\rData analysis:\t\t[30%]\rData analysis:\t\t[46%]\rData analysis:\t\t[61%]\rData analysis:\t\t[76%]\rData analysis:\t\t[92%]\rData analysis:\t\t[100%]\rdouble free or corruption (!prev)\n"
+}

@@ -1,0 +1,23 @@
+[package]
+name = "aucdtect"
+version = "0.8.2"
+edition = "2021"
+description = "Rewrite of auCDtect 0.8.2 (CD-DA vs lossy-source detector), output-compatible with the original"
+publish = false
+
+[[bin]]
+name = "aucdtect"
+path = "src/main.rs"
+
+[dependencies]
+claxon = "0.4.3"
+
+# Maths library: glibc on Linux (its log/atan2 reproduce the original bit for bit, including the
+# rounding noise of its unused curve fit); elsewhere the pure-Rust libm, so other platforms are at
+# least deterministic. Both give identical verdicts on every test case (see src/math.rs).
+[target.'cfg(not(all(target_os = "linux", target_env = "gnu")))'.dependencies]
+libm = "0.2"
+
+[profile.release]
+debug = false
+panic = "abort"

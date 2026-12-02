@@ -1,0 +1,12 @@
+{
+ "case": "file__rate48k__v-m0",
+ "args": [
+  "-v",
+  "-m0",
+  "corpus/synth/rate48k.wav"
+ ],
+ "stdin": null,
+ "rc": 0,
+ "stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[rate48k.wav]\nDetected average hi-boundary frequency: 2.235937e+04 Hz\nDetected average lo-boundary frequency: 1.454129e+04 Hz\nDetected average hi-cut frequency: 2.223102e+04 Hz\nDetected average lo-cut frequency: 0.000000e+00 Hz\nMaximum probablis boundary frequency: 2.299800e+04 Hz\nCoefficient of nonlinearity of a phase: 2.412017e+00\nFirst order smothness: 3.559322e-01\nSecond order smothness: 0.000000e+00\n\n------------------------------------------------------------\nThis track looks like CDDA with probability 100%\n\n",
+ "stderr": "Data analysis:\t\t[1%]\rData analysis:\t\t[3%]\rData analysis:\t\t[5%]\rData analysis:\t\t[6%]\rData analysis:\t\t[8%]\rData analysis:\t\t[10%]\rData analysis:\t\t[11%]\rData analysis:\t\t[13%]\rData analysis:\t\t[15%]\rData analysis:\t\t[17%]\rData analysis:\t\t[18%]\rData analysis:\t\t[20%]\rData analysis:\t\t[22%]\rData analysis:\t\t[23%]\rData analysis:\t\t[25%]\rData analysis:\t\t[27%]\rData analysis:\t\t[29%]\rData analysis:\t\t[30%]\rData analysis:\t\t[32%]\rData analysis:\t\t[34%]\rData analysis:\t\t[35%]\rData analysis:\t\t[37%]\rData analysis:\t\t[39%]\rData analysis:\t\t[40%]\rData analysis:\t\t[42%]\rData analysis:\t\t[44%]\rData analysis:\t\t[46%]\rData analysis:\t\t[47%]\rData analysis:\t\t[49%]\rData analysis:\t\t[51%]\rData analysis:\t\t[52%]\rData analysis:\t\t[54%]\rData analysis:\t\t[56%]\rData analysis:\t\t[58%]\rData analysis:\t\t[59%]\rData analysis:\t\t[61%]\rData analysis:\t\t[63%]\rData analysis:\t\t[64%]\rData analysis:\t\t[66%]\rData analysis:\t\t[68%]\rData analysis:\t\t[69%]\rData analysis:\t\t[71%]\rData analysis:\t\t[73%]\rData analysis:\t\t[75%]\rData analysis:\t\t[76%]\rData analysis:\t\t[78%]\rData analysis:\t\t[80%]\rData analysis:\t\t[81%]\rData analysis:\t\t[83%]\rData analysis:\t\t[85%]\rData analysis:\t\t[87%]\rData analysis:\t\t[88%]\rData analysis:\t\t[90%]\rData analysis:\t\t[92%]\rData analysis:\t\t[93%]\rData analysis:\t\t[95%]\rData analysis:\t\t[97%]\rData analysis:\t\t[98%]\rData analysis:\t\t[100%]\r"
+}

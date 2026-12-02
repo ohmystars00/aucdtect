@@ -1,0 +1,13 @@
+{
+ "case": "file__truncated__v-m40",
+ "args": [
+  "-v",
+  "-m40",
+  "corpus/synth/truncated.wav"
+ ],
+ "stdin": null,
+ "rc": -6,
+ "timeout": false,
+ "stdout": "",
+ "stderr": "Data analysis:\t\t[100%]\rdouble free or corruption (!prev)\n"
+}

@@ -1,0 +1,13 @@
+{
+ "case": "stdin__truncated__v-m0",
+ "args": [
+  "-v",
+  "-m0",
+  "--"
+ ],
+ "stdin": "corpus/synth/truncated.wav",
+ "rc": 0,
+ "timeout": false,
+ "stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[stdin]\n",
+ "stderr": "Data analysis:\t\t[3%]\rData analysis:\t\t[6%]\rData analysis:\t\t[9%]\rData analysis:\t\t[12%]\rData analysis:\t\t[15%]\rData analysis:\t\t[18%]\rData analysis:\t\t[21%]\rData analysis:\t\t[24%]\rData analysis:\t\t[27%]\rData analysis:\t\t[30%]\rData analysis:\t\t[34%]\rData analysis:\t\t[37%]\rData analysis:\t\t[37%]\r"
+}

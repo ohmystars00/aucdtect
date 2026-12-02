@@ -1,0 +1,12 @@
+{
+ "case": "file__sine1k__v-m40",
+ "args": [
+  "-v",
+  "-m40",
+  "corpus/synth/sine1k.wav"
+ ],
+ "stdin": null,
+ "rc": 0,
+ "stdout": "auCDtect: CD records authenticity detector, version 0.8.2\nCopyright (c) 2004 Oleg Berngardt. All rights reserved.\nCopyright (c) 2004 Alexander Djourik. All rights reserved.\n------------------------------------------------------------\nProcessing file:\t[sine1k.wav]\nDetected average hi-boundary frequency: 1.508200e+04 Hz\nDetected average lo-boundary frequency: 4.952333e+03 Hz\nDetected average hi-cut frequency: 1.392433e+04 Hz\nDetected average lo-cut frequency: 5.009667e+03 Hz\nMaximum probablis boundary frequency: 2.161700e+04 Hz\nCoefficient of nonlinearity of a phase: 3.530554e-01\nFirst order smothness: 1.000000e+00\nSecond order smothness: 1.000000e+00\n\n------------------------------------------------------------\nThis track looks like MPEG with probability 100%\n\n",
+ "stderr": "Data analysis:\t\t[38%]\rData analysis:\t\t[76%]\rData analysis:\t\t[100%]\r"
+}
